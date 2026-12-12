@@ -1,0 +1,79 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>管理类 · 随缘仙境 RO 商城</title>
+  <meta name="description" content="为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。">
+  <link rel="icon" href="/images/store/favicon.svg">
+  <link rel="stylesheet" href="https://repos.casualro.top/shared/chrome.css">
+  <link rel="stylesheet" href="/store.css?v=ee2a3351d0d2">
+  <script defer src="/store.js?v=d8eb7437e6ab"></script>
+  
+  <meta name="store-image-cdn" content="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master" data-root="/">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <script>
+    document.addEventListener('error', function(event) {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement)) return;
+      const setting = document.querySelector('meta[name="store-image-cdn"]');
+      const prefix = setting.content + '/';
+      const source = image.currentSrc || image.src;
+      if (source.startsWith(prefix)) {
+        image.removeAttribute('srcset');
+        image.src = setting.dataset.root + source.slice(prefix.length);
+      }
+    }, true);
+  </script>
+  
+<meta name="generator" content="Hexo 5.1.1"><link rel="alternate" href="/atom.xml" title="仙境商城" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css">
+<link rel="stylesheet" href="/css/prism-line-numbers.css" type="text/css"></head>
+<body data-products-url="/store-products.json" data-root="/">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="header"></header><script defer data-site="store" data-mode="navigation" src="https://repos.casualro.top/shared/site.js"></script>
+  <header class="store-masthead" style="background-image:url('https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png')" data-background-origin="/images/store/hero-sakura.png" data-background-cdn="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png">
+    <a class="store-brand" href="/"><img src="/images/store/favicon.svg" alt="" width="56" height="56"><span><strong>随缘仙境 RO 商城</strong><small>Ragnarok Online · NPC Script Store</small></span></a>
+    <a class="home-link" target="_blank" rel="noopener" href="https://casualro.top/">返回官网 ↗</a>
+  </header>
+  <nav class="store-navigation" aria-label="商城导航">
+    <a href="/" >⌂ 首页</a>
+    <a href="/catalog/">▦ 全部商品</a>
+    <a href="/catalog/?sort=updated">◷ 最近更新</a>
+    <a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ 省流版清单（NPC List）↗</a>
+    <form action="/catalog/" role="search"><label class="sr-only" for="store-search">搜索商品编号、名称或功能</label><input id="store-search" type="search" name="q" placeholder="搜索商品编号、名称或功能…"><button aria-label="搜索">⌕</button></form>
+  </nav>
+  <main id="main" class="store-main">
+<p class="breadcrumbs"><a href="/">首页</a> › 商品分类 › 管理类</p>
+<div class="store-workspace catalog-workspace" data-catalog data-category="管理类">
+<aside class="store-sidebar">
+  <h2>✿ 商品分类</h2>
+  <nav aria-label="商品分类"><a href="/catalog/" >全部商品 <span>119</span></a>
+  <a href="/catalog/%E5%95%86%E5%BA%97%E7%B1%BB/" >商店类<span>22</span></a><a href="/catalog/%E5%8A%9F%E8%83%BD%E7%B1%BB/" >功能类<span>33</span></a><a href="/catalog/%E6%89%A9%E5%B1%95%E5%8C%85/" >扩展包<span>7</span></a><a href="/catalog/%E4%BC%A0%E9%80%81%E7%B1%BB/" >传送类<span>11</span></a><a href="/catalog/%E6%B4%BB%E5%8A%A8%E7%B1%BB/" >活动类<span>5</span></a><a href="/catalog/%E5%89%AF%E6%9C%AC%E7%B1%BB/" >副本类<span>21</span></a><a href="/catalog/%E4%BB%BB%E5%8A%A1%E7%B1%BB/" >任务类<span>10</span></a><a href="/catalog/%E5%91%BD%E4%BB%A4%E7%B1%BB/" >命令类<span>2</span></a><a href="/catalog/%E7%AE%A1%E7%90%86%E7%B1%BB/" aria-current="page">管理类<span>3</span></a><a href="/catalog/%E8%A7%A6%E5%8F%91%E5%99%A8/" >触发器<span>5</span></a></nav>
+  <details class="catalog-filter-panel" open><summary>价格与适用系列筛选 <span aria-hidden="true">⌄</span></summary><form id="catalog-filters"><h3>快速筛选</h3><label>适用系列<select name="series"><option value="">全部系列</option><option>rAthena 系列</option></select></label><fieldset><legend>价格区间（元）</legend><div class="price-range"><label><span class="sr-only">最低价格</span><input name="min" type="number" min="0" step="0.01" placeholder="最低"></label><span>—</span><label><span class="sr-only">最高价格</span><input name="max" type="number" min="0" step="0.01" placeholder="最高"></label></div></fieldset><button class="button" type="submit">筛选商品</button><button class="reset-button" type="reset">清除筛选</button></form></details>
+</aside>
+
+<section class="store-content"><header class="catalog-heading"><div><span class="eyebrow">SCRIPT COLLECTION</span><h1>管理类</h1><p>按编号、功能与适用系列，找到需要的脚本。</p></div><a class="button" target="_blank" rel="noopener" href="https://npc.casualro.top/">省流版清单 ↗</a></header>
+<form class="catalog-toolbar" id="catalog-toolbar"><label><span class="sr-only">搜索商品</span><input type="search" name="q" placeholder="搜索编号、名称或功能"></label><label>排序 <select name="sort"><option value="created">最新上架</option><option value="updated">最近更新</option><option value="price-asc">价格从低到高</option><option value="price-desc">价格从高到低</option><option value="id">商品编号</option></select></label><button class="small-button" type="submit">搜索</button></form>
+<p class="result-count" aria-live="polite">共 3 款商品</p>
+<noscript><p>以下展示本分类全部商品；启用 JavaScript 可搜索、筛选及分页。</p></noscript>
+<div class="product-grid catalog-products"><article class="product-card" data-product-id="1001">
+  <a class="product-cover" href="/game/ro/npc/1001-gmbook/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1001.jpg" alt="GM 手册"><span class="cover-category">管理类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1001-gmbook/readme/">GM 手册</a></h3><p class="product-meta">#1001 <span>v1.1</span></p><p class="product-summary">手册整合了 GM 常用的在线管理功能：控制中枢传送、系统管理终端、玩家管理终端、常用 GM 命令、获取必要补给、装备神之套装 等 ...</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥500</strong><a class="small-button" href="/game/ro/npc/1001-gmbook/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1002">
+  <a class="product-cover" href="/game/ro/npc/1002-playerterminal/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1002.webp" alt="玩家管理终端"><span class="cover-category">管理类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1002-playerterminal/readme/">玩家管理终端</a></h3><p class="product-meta">#1002 <span>v1.0</span></p><p class="product-summary">整合了 GM 常用的在线管理玩家功能，包括但不限于授予/回收权限、金钱、点数、道具；以及杀死/复活/召唤/跟随/禁言/踢出/冻结/监禁/封禁/解禁玩家</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥500</strong><a class="small-button" href="/game/ro/npc/1002-playerterminal/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1003">
+  <a class="product-cover" href="/game/ro/npc/1003-serverterminal/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1003.webp" alt="系统管理终端"><span class="cover-category">管理类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1003-serverterminal/readme/">系统管理终端</a></h3><p class="product-meta">#1003 <span>v1.0</span></p><p class="product-summary">整合了 GM 常用的在线管理系统功能，包括服务器倍率调整、服务器调试命令、服务器维护通知等</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥100</strong><a class="small-button" href="/game/ro/npc/1003-serverterminal/readme/">详情 →</a></div></div>
+</article>
+</div>
+<nav class="catalog-pagination" aria-label="商品分页"></nav>
+</section></div>
+</main>
+  <footer class="store-footer"><strong>随缘仙境 RO 商城</strong><p>为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。</p><a href="/catalog/">全部商品</a> · <a target="_blank" rel="noopener" href="https://npc.casualro.top/">NPC List</a></footer>
+</body>
+</html>

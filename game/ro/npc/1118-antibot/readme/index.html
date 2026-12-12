@@ -1,0 +1,294 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>「仙境脚本」反外挂验证器 · 随缘仙境 RO 商城</title>
+  <meta name="description" content="以角色为单位，每次登录后随机进行反外挂验证：支持 验证码模式 和 实战模式 两种验证方式。内置多种玩家规避验证的保险手段，同时可选设置 VIP 不做验证。">
+  <link rel="icon" href="/images/store/favicon.svg">
+  <link rel="stylesheet" href="https://repos.casualro.top/shared/chrome.css">
+  <link rel="stylesheet" href="/store.css?v=ee2a3351d0d2">
+  <script defer src="/store.js?v=d8eb7437e6ab"></script>
+  
+  <meta name="store-image-cdn" content="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master" data-root="/">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <script>
+    document.addEventListener('error', function(event) {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement)) return;
+      const setting = document.querySelector('meta[name="store-image-cdn"]');
+      const prefix = setting.content + '/';
+      const source = image.currentSrc || image.src;
+      if (source.startsWith(prefix)) {
+        image.removeAttribute('srcset');
+        image.src = setting.dataset.root + source.slice(prefix.length);
+      }
+    }, true);
+  </script>
+  
+<meta name="generator" content="Hexo 5.1.1"><link rel="alternate" href="/atom.xml" title="仙境商城" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css">
+<link rel="stylesheet" href="/css/prism-line-numbers.css" type="text/css"></head>
+<body data-products-url="/store-products.json" data-root="/">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="header"></header><script defer data-site="store" data-mode="navigation" src="https://repos.casualro.top/shared/site.js"></script>
+  <header class="store-masthead" style="background-image:url('https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png')" data-background-origin="/images/store/hero-sakura.png" data-background-cdn="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png">
+    <a class="store-brand" href="/"><img src="/images/store/favicon.svg" alt="" width="56" height="56"><span><strong>随缘仙境 RO 商城</strong><small>Ragnarok Online · NPC Script Store</small></span></a>
+    <a class="home-link" target="_blank" rel="noopener" href="https://casualro.top/">返回官网 ↗</a>
+  </header>
+  <nav class="store-navigation" aria-label="商城导航">
+    <a href="/" >⌂ 首页</a>
+    <a href="/catalog/">▦ 全部商品</a>
+    <a href="/catalog/?sort=updated">◷ 最近更新</a>
+    <a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ 省流版清单（NPC List）↗</a>
+    <form action="/catalog/" role="search"><label class="sr-only" for="store-search">搜索商品编号、名称或功能</label><input id="store-search" type="search" name="q" placeholder="搜索商品编号、名称或功能…"><button aria-label="搜索">⌕</button></form>
+  </nav>
+  <main id="main" class="store-main">
+
+<p class="breadcrumbs"><a href="/">首页</a> › <a href="/catalog/%E8%A7%A6%E5%8F%91%E5%99%A8/">触发器</a> › #1118</p>
+<section class="product-detail"><div class="product-gallery" aria-label="商品图片及视频"><div class="gallery-stage"><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1118.jpg" alt="反外挂验证器"></div><div class="gallery-thumbnails"></div></div>
+<div class="detail-info"><span class="pill">触发器</span><p class="eyebrow">#1118</p><h1>反外挂验证器</h1><p class="detail-summary">以角色为单位，每次登录后随机进行反外挂验证：支持 验证码模式 和 实战模式 两种验证方式。内置多种玩家规避验证的保险手段，同时可选设置 VIP 不做验证。</p><dl class="detail-facts"><div><dt>当前版本</dt><dd>v1.0</dd></div><div><dt>适用系列</dt><dd>rAthena 系列</dd></div><div><dt>最近更新</dt><dd>2025-05-12</dd></div><div><dt>脚本编号</dt><dd>1118</dd></div></dl><div class="purchase-panel"><strong class="price">￥198</strong><span>购买方式请查看下方商品说明</span></div><p class="detail-note">购买前请阅读完整说明，确认适用环境与安装要求。</p></div></section>
+
+<div class="detail-body"><article class="product-article"><header class="article-heading"><h2>商品详情</h2><nav class="article-sections" aria-label="正文目录"></nav></header><div class="markdown-body"><h2 id="0x00-脚本信息"><a href="#0x00-脚本信息" class="headerlink" title="0x00 脚本信息"></a>0x00 脚本信息</h2><table>
+<thead>
+<tr>
+<th align="center">脚本编号</th>
+<th align="left">1118</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">脚本名称</td>
+<td align="left">反外挂验证器</td>
+</tr>
+<tr>
+<td align="center">脚本类型</td>
+<td align="left">触发器</td>
+</tr>
+<tr>
+<td align="center">适用系列</td>
+<td align="left">rAthena 系列</td>
+</tr>
+<tr>
+<td align="center">作者 &amp; 版权</td>
+<td align="left">CRO-Dev-Team（随缘仙境开发团队）</td>
+</tr>
+<tr>
+<td align="center">当前版本</td>
+<td align="left">v1.0</td>
+</tr>
+</tbody></table>
+<h2 id="0x10-交易方式"><a href="#0x10-交易方式" class="headerlink" title="0x10 交易方式"></a>0x10 交易方式</h2><table>
+<thead>
+<tr>
+<th align="center"><font color="red">零售价</font></th>
+<th align="left"><code>￥198</code> (CNY)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">淘宝平台</td>
+<td align="left">【<a href="TODO">商品链接</a>】</td>
+</tr>
+<tr>
+<td align="center">国内转账</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">微信</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">支付宝</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">QQ</a>】</td>
+</tr>
+<tr>
+<td align="center">海外转账</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/overseas.html">WechatPay HK</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/overseas.html">Alipay HK</a>】【<a target="_blank" rel="noopener" href="https://ko-fi.com/casualragnarok/">KO-FI</a>】【Paypal (Contact Us)】</td>
+</tr>
+</tbody></table>
+<h2 id="0x20-脚本介绍"><a href="#0x20-脚本介绍" class="headerlink" title="0x20 脚本介绍"></a>0x20 脚本介绍</h2><p>以角色为单位，每次登录后随机进行反外挂验证：</p>
+<ul>
+<li>如果验证通过，给予补偿： HP/SP/AP 全满，附加状态 123，回传原来位置</li>
+<li>如果验证不通过，关小黑屋 60 分钟。</li>
+<li>关禁闭完成后需要做出狱任务（需要额外购买《<a href="https://store.casualro.top/game/ro/npc/1004-prison/readme/">监狱系统</a>》）</li>
+</ul>
+<blockquote>
+<p>同账号下不同角色，只要切换后都需要重新验证，并非一劳永逸</p>
+</blockquote>
+<h3 id="0x21-使用条件"><a href="#0x21-使用条件" class="headerlink" title="0x21 使用条件"></a>0x21 使用条件</h3><p>需要修改 <code>conf/battle/misc.conf</code> 的 <code>manner_system</code> 值才能正常使用：</p>
+<p>要求把【<strong>4: 禁止使用指令</strong>】去掉，建议配置值为 27。</p>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/npc/1118-antibot/readme/01.png"></p>
+<h3 id="0x22-支持模式"><a href="#0x22-支持模式" class="headerlink" title="0x22 支持模式"></a>0x22 支持模式</h3><ol>
+<li>验证码模式： 需要输入分布在大段文本中的红色字符，错误 3 次则验证失败</li>
+</ol>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/npc/1118-antibot/readme/02.png"></p>
+<ol start="2">
+<li>实战模式： 需要在 60 秒内击杀正确名字的魔物，错误 1 次则验证失败</li>
+</ol>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/npc/1118-antibot/readme/03.jpg"></p>
+<h3 id="0x23-脚本触发机制"><a href="#0x23-脚本触发机制" class="headerlink" title="0x23 脚本触发机制"></a>0x23 脚本触发机制</h3><ol>
+<li>玩家击杀魔物后，有 5% 概率触发 <code>验证码模式</code></li>
+<li>玩家击杀魔物后，有 5% 概率触发 <code>实战模式</code></li>
+<li>玩家如果是 VIP，可规避反外挂验证</li>
+<li>玩家如果在当此登录已通过验证，不会再触发验证</li>
+</ol>
+<h3 id="0x24-验证失败惩罚"><a href="#0x24-验证失败惩罚" class="headerlink" title="0x24 验证失败惩罚"></a>0x24 验证失败惩罚</h3><ol>
+<li>移送监狱</li>
+<li>变成魔物</li>
+<li>禁止发言</li>
+<li>禁止使用技能</li>
+<li>禁止使用/捡取/丢弃物品</li>
+<li>禁止创建房间/商店</li>
+</ol>
+<h3 id="0x26-玩家验证失败自救"><a href="#0x26-玩家验证失败自救" class="headerlink" title="0x26 玩家验证失败自救"></a>0x26 玩家验证失败自救</h3><ul>
+<li>强制关掉游戏，重新进入后会再次触发 <code>验证码模式</code> 验证</li>
+<li>在允许移动的情况下，在验证地图左上角可以找到自助 NPC，与其对话可以直接触发 <code>验证码模式</code> 验证</li>
+</ul>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/npc/1118-antibot/readme/04.jpg"></p>
+<h3 id="0x27-玩家逃避预防"><a href="#0x27-玩家逃避预防" class="headerlink" title="0x27 玩家逃避预防"></a>0x27 玩家逃避预防</h3><ul>
+<li>若玩家在验证过程中强制关闭游戏，重新登录后会强制触发 <code>验证码模式</code> 验证</li>
+<li>若玩家在验证失败后强制关闭游戏，重新登录后依然继续惩罚倒计时</li>
+<li>玩家若消极对待验证（不肯交互/不肯击杀），将会无法离开验证地图，直到重新登录后会强制触发 <code>验证码模式</code> 验证</li>
+<li>除了 GM 外，请勿赋予任何玩家 @unjail（释放监禁） 和 @unmute（释放禁言） 命令权限</li>
+</ul>
+<h3 id="0x28-调试建议修改参数"><a href="#0x28-调试建议修改参数" class="headerlink" title="0x28 调试建议修改参数"></a>0x28 调试建议修改参数</h3><ol>
+<li>修改 <code>.UNCHECK_VIP_LV = 100</code>， 否则 GM 无法调试</li>
+<li>修改 <code>.DEBUG_CAPTCHA = true</code>， 只要击杀 1 只魔物必定触发 <code>验证码模式</code>（二选一）</li>
+<li>修改 <code>.DEBUG_BATTLE = true</code>， 只要击杀 1 只魔物必定触发 <code>实战模式</code>（二选一）</li>
+<li>修改 <code>.CHECK_INST = true</code>，即使在副本中也支持触发验证</li>
+<li>修改 <code>.MIN_KILL_MOB_AMOUNT = N</code> 的数值，只有在击杀超过 N 只魔物时才触发验证</li>
+</ol>
+<h2 id="0x30-实机演示"><a href="#0x30-实机演示" class="headerlink" title="0x30 实机演示"></a>0x30 实机演示</h2><iframe src="https://player.bilibili.com/player.html?autoplay=0&amp;bvid=BV1jtEGztErm" width="100%" height="460" title="「随缘仙境」1118-AntiBot" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="true">
+</iframe>
+
+<details>
+<summary><b>备用视频源：youtube</b></summary>
+<br>
+
+<iframe src="https://www.youtube.com/embed/goc8TR3f4jA" width="100%" height="460" title="「随缘仙境」1118-AntiBot" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="true">
+</iframe>
+
+</details>
+
+<h2 id="0x40-版本记录"><a href="#0x40-版本记录" class="headerlink" title="0x40 版本记录"></a>0x40 版本记录</h2><table>
+<thead>
+<tr>
+<th align="center">当前版本</th>
+<th align="center">作者</th>
+<th align="left">升级内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">v1.0</td>
+<td align="center">CRO-Dev-Team</td>
+<td align="left">创建</td>
+</tr>
+</tbody></table>
+<details>
+<summary><b>历史版本记录</b></summary>
+<br>
+
+<table>
+<thead>
+<tr>
+<th align="center">历史版本</th>
+<th align="center">作者</th>
+<th align="left">升级内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="left">-</td>
+</tr>
+</tbody></table>
+</details>
+
+
+<h2 id="0x40-更多脚本"><a href="#0x40-更多脚本" class="headerlink" title="0x40 更多脚本"></a>0x40 更多脚本</h2><table>
+<thead>
+<tr>
+<th align="center">线上门店</th>
+<th align="center">传送门</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">仙境商城</td>
+<td align="center">【<a target="_blank" rel="noopener" href="https://store.ragnarok.buzz/">全球直连</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.gitee.io/ro-store/">国内线路</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/ro-store/">海外线路</a>】</td>
+</tr>
+<tr>
+<td align="center">淘宝直营</td>
+<td align="center">【<a target="_blank" rel="noopener" href="https://shop198516620.taobao.com/?spm=a1z10.5-c-s.0.0.6ccd5b6aRXeJIo">缘续城</a>】</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><a href="../../../npclist/readme/">在售 NPC 脚本清单</a></p>
+</blockquote>
+<h2 id="0xFF-联系我们"><a href="#0xFF-联系我们" class="headerlink" title="0xFF 联系我们"></a>0xFF 联系我们</h2><table>
+<thead>
+<tr>
+<th align="center">联系方式</th>
+<th align="center">信息</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">QQ</td>
+<td align="center">123742030</td>
+</tr>
+<tr>
+<td align="center">Email</td>
+<td align="center"><a href="mailto:123742030@qq.com">123742030@qq.com</a></td>
+</tr>
+<tr>
+<td align="center">Telegram</td>
+<td align="center"><a target="_blank" rel="noopener" href="https://t.me/CasualRagnarok">https://t.me/CasualRagnarok</a></td>
+</tr>
+<tr>
+<td align="center">Discord</td>
+<td align="center"><a target="_blank" rel="noopener" href="https://discord.gg/epsZfNng">https://discord.gg/epsZfNng</a></td>
+</tr>
+<tr>
+<td align="center">Wechat</td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/contacts/CRO-CC.jpg" alt="微信客服"></td>
+</tr>
+</tbody></table>
+<script>
+        document.querySelectorAll('.github-emoji')
+          .forEach(el => {
+            if (!el.dataset.src) { return; }
+            const img = document.createElement('img');
+            img.style = 'display:none !important;';
+            img.src = el.dataset.src;
+            img.addEventListener('error', () => {
+              img.remove();
+              el.style.color = 'inherit';
+              el.style.backgroundImage = 'none';
+              el.style.background = 'none';
+            });
+            img.addEventListener('load', () => {
+              img.remove();
+            });
+            document.body.appendChild(img);
+          });
+      </script></div></article><div class="detail-rail"><aside class="detail-sidebar"><h2>快捷入口</h2><a href="/catalog/">▦ 全部商品 →</a><a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ NPC List 省流版 →</a><a href="/catalog/%E8%A7%A6%E5%8F%91%E5%99%A8/">触发器 · 同类脚本 →</a></aside>
+<section class="product-ad" aria-label="广告" data-ad-enabled="true">
+  <p class="product-ad-label">广告</p>
+  <div class="product-ad-frame">
+    <ins class="adsbygoogle" style="display:block;width:100%;height:100%" data-ad-client="ca-pub-4642672915857408" data-ad-slot="2059343046" data-ad-format="vertical" data-full-width-responsive="false"></ins>
+  </div>
+</section>
+
+</div></div>
+<section><div class="section-heading"><h2>✿ 同类脚本</h2></div><div class="related-grid"><article class="product-card" data-product-id="1013">
+  <a class="product-cover" href="/game/ro/npc/1013-bossannounce/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1013.jpg" alt="任意 BOSS 死亡公告"><span class="cover-category">触发器</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1013-bossannounce/readme/">任意 BOSS 死亡公告</a></h3><p class="product-meta">#1013 <span>v1.0</span></p><p class="product-summary">任意 MVP/BOSS 死亡后自动发送世界广播，用于公告给予 “最后一击” 的玩家、以及 MVP/BOSS 的死亡时间</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥38</strong><a class="small-button" href="/game/ro/npc/1013-bossannounce/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1014">
+  <a class="product-cover" href="/game/ro/npc/1014-killbossevent/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1014.jpg" alt="任意 BOSS 击杀触发器"><span class="cover-category">触发器</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1014-killbossevent/readme/">任意 BOSS 击杀触发器</a></h3><p class="product-meta">#1014 <span>v1.3</span></p><p class="product-summary">MVP/BOSS 击杀事件触发器：播报击杀公告、且在 “最后一击” 玩家的身边低概率掉落稀有特殊物品</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥98</strong><a class="small-button" href="/game/ro/npc/1014-killbossevent/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1015">
+  <a class="product-cover" href="/game/ro/npc/1015-chanceevent/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1015.webp" alt="地图机遇事件"><span class="cover-category">触发器</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1015-chanceevent/readme/">地图机遇事件</a></h3><p class="product-meta">#1015 <span>v1.0</span></p><p class="product-summary">各个地图区域每小时随机产生不同天气、每种天气对应一种机遇事件。极低概率还有两种特殊的世界事件，在所有地图生效 ...</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥100</strong><a class="small-button" href="/game/ro/npc/1015-chanceevent/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1077">
+  <a class="product-cover" href="/game/ro/npc/1077-instrecaller/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1077.webp" alt="副本召回"><span class="cover-category">触发器</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1077-instrecaller/readme/">副本召回</a></h3><p class="product-meta">#1077 <span>v1.0</span></p><p class="product-summary">因各种原因、在副本中断线离开游戏后，若 3 分钟内重新上线、会被重新召回副本，人物状态保持与断线前一致。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥200</strong><a class="small-button" href="/game/ro/npc/1077-instrecaller/readme/">详情 →</a></div></div>
+</article>
+</div></section>
+</main>
+  <footer class="store-footer"><strong>随缘仙境 RO 商城</strong><p>为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。</p><a href="/catalog/">全部商品</a> · <a target="_blank" rel="noopener" href="https://npc.casualro.top/">NPC List</a></footer>
+</body>
+</html>

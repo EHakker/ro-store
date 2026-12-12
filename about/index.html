@@ -1,0 +1,73 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>about · 随缘仙境 RO 商城</title>
+  <meta name="description" content="为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。">
+  <link rel="icon" href="/images/store/favicon.svg">
+  <link rel="stylesheet" href="https://repos.casualro.top/shared/chrome.css">
+  <link rel="stylesheet" href="/store.css?v=ee2a3351d0d2">
+  <script defer src="/store.js?v=d8eb7437e6ab"></script>
+  
+  <meta name="store-image-cdn" content="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master" data-root="/">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <script>
+    document.addEventListener('error', function(event) {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement)) return;
+      const setting = document.querySelector('meta[name="store-image-cdn"]');
+      const prefix = setting.content + '/';
+      const source = image.currentSrc || image.src;
+      if (source.startsWith(prefix)) {
+        image.removeAttribute('srcset');
+        image.src = setting.dataset.root + source.slice(prefix.length);
+      }
+    }, true);
+  </script>
+  
+<meta name="generator" content="Hexo 5.1.1"><link rel="alternate" href="/atom.xml" title="仙境商城" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css">
+<link rel="stylesheet" href="/css/prism-line-numbers.css" type="text/css"></head>
+<body data-products-url="/store-products.json" data-root="/">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="header"></header><script defer data-site="store" data-mode="navigation" src="https://repos.casualro.top/shared/site.js"></script>
+  <header class="store-masthead" style="background-image:url('https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png')" data-background-origin="/images/store/hero-sakura.png" data-background-cdn="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png">
+    <a class="store-brand" href="/"><img src="/images/store/favicon.svg" alt="" width="56" height="56"><span><strong>随缘仙境 RO 商城</strong><small>Ragnarok Online · NPC Script Store</small></span></a>
+    <a class="home-link" target="_blank" rel="noopener" href="https://casualro.top/">返回官网 ↗</a>
+  </header>
+  <nav class="store-navigation" aria-label="商城导航">
+    <a href="/" >⌂ 首页</a>
+    <a href="/catalog/">▦ 全部商品</a>
+    <a href="/catalog/?sort=updated">◷ 最近更新</a>
+    <a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ 省流版清单（NPC List）↗</a>
+    <form action="/catalog/" role="search"><label class="sr-only" for="store-search">搜索商品编号、名称或功能</label><input id="store-search" type="search" name="q" placeholder="搜索商品编号、名称或功能…"><button aria-label="搜索">⌕</button></form>
+  </nav>
+  <main id="main" class="store-main">
+
+<div class="detail-body"><article class="product-article"><header class="article-heading"><h2>about</h2><nav class="article-sections" aria-label="正文目录"></nav></header><div class="markdown-body"><script>
+        document.querySelectorAll('.github-emoji')
+          .forEach(el => {
+            if (!el.dataset.src) { return; }
+            const img = document.createElement('img');
+            img.style = 'display:none !important;';
+            img.src = el.dataset.src;
+            img.addEventListener('error', () => {
+              img.remove();
+              el.style.color = 'inherit';
+              el.style.backgroundImage = 'none';
+              el.style.background = 'none';
+            });
+            img.addEventListener('load', () => {
+              img.remove();
+            });
+            document.body.appendChild(img);
+          });
+      </script></div></article><div class="detail-rail"><aside class="detail-sidebar"><h2>快捷入口</h2><a href="/catalog/">▦ 全部商品 →</a><a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ NPC List 省流版 →</a></aside></div></div>
+
+
+</main>
+  <footer class="store-footer"><strong>随缘仙境 RO 商城</strong><p>为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。</p><a href="/catalog/">全部商品</a> · <a target="_blank" rel="noopener" href="https://npc.casualro.top/">NPC List</a></footer>
+</body>
+</html>

@@ -1,0 +1,296 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>「仙境脚本」世界 BOSS 活动 · 随缘仙境 RO 商城</title>
+  <meta name="description" content="召唤随机世界 Boss，击败后获得宝藏。领导者有权分配或处置战利品。Boss HP 每增加或减少 1,500,000，附近的玩家，每 10 秒更新一次。当 boss 被击败时，将触发增加的经验和将速率降低到整个服务器 1 小时。">
+  <link rel="icon" href="/images/store/favicon.svg">
+  <link rel="stylesheet" href="https://repos.casualro.top/shared/chrome.css">
+  <link rel="stylesheet" href="/store.css?v=ee2a3351d0d2">
+  <script defer src="/store.js?v=d8eb7437e6ab"></script>
+  
+  <meta name="store-image-cdn" content="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master" data-root="/">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <script>
+    document.addEventListener('error', function(event) {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement)) return;
+      const setting = document.querySelector('meta[name="store-image-cdn"]');
+      const prefix = setting.content + '/';
+      const source = image.currentSrc || image.src;
+      if (source.startsWith(prefix)) {
+        image.removeAttribute('srcset');
+        image.src = setting.dataset.root + source.slice(prefix.length);
+      }
+    }, true);
+  </script>
+  
+<meta name="generator" content="Hexo 5.1.1"><link rel="alternate" href="/atom.xml" title="仙境商城" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css">
+<link rel="stylesheet" href="/css/prism-line-numbers.css" type="text/css"></head>
+<body data-products-url="/store-products.json" data-root="/">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="header"></header><script defer data-site="store" data-mode="navigation" src="https://repos.casualro.top/shared/site.js"></script>
+  <header class="store-masthead" style="background-image:url('https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png')" data-background-origin="/images/store/hero-sakura.png" data-background-cdn="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png">
+    <a class="store-brand" href="/"><img src="/images/store/favicon.svg" alt="" width="56" height="56"><span><strong>随缘仙境 RO 商城</strong><small>Ragnarok Online · NPC Script Store</small></span></a>
+    <a class="home-link" target="_blank" rel="noopener" href="https://casualro.top/">返回官网 ↗</a>
+  </header>
+  <nav class="store-navigation" aria-label="商城导航">
+    <a href="/" >⌂ 首页</a>
+    <a href="/catalog/">▦ 全部商品</a>
+    <a href="/catalog/?sort=updated">◷ 最近更新</a>
+    <a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ 省流版清单（NPC List）↗</a>
+    <form action="/catalog/" role="search"><label class="sr-only" for="store-search">搜索商品编号、名称或功能</label><input id="store-search" type="search" name="q" placeholder="搜索商品编号、名称或功能…"><button aria-label="搜索">⌕</button></form>
+  </nav>
+  <main id="main" class="store-main">
+
+<p class="breadcrumbs"><a href="/">首页</a> › <a href="/catalog/%E6%B4%BB%E5%8A%A8%E7%B1%BB/">活动类</a> › #1010</p>
+<section class="product-detail"><div class="product-gallery" aria-label="商品图片及视频"><div class="gallery-stage"><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1010.webp" alt="世界 BOSS 活动"></div><div class="gallery-thumbnails"></div></div>
+<div class="detail-info"><span class="pill">活动类</span><p class="eyebrow">#1010</p><h1>世界 BOSS 活动</h1><p class="detail-summary">召唤随机世界 Boss，击败后获得宝藏。领导者有权分配或处置战利品。Boss HP 每增加或减少 1,500,000，附近的玩家，每 10 秒更新一次。当 boss 被击败时，将触发增加的经验和将速率降低到整个服务器 1 小时。</p><dl class="detail-facts"><div><dt>当前版本</dt><dd>v3.5</dd></div><div><dt>适用系列</dt><dd>rAthena 系列</dd></div><div><dt>最近更新</dt><dd>2026-12-09</dd></div><div><dt>脚本编号</dt><dd>1010</dd></div></dl><div class="purchase-panel"><strong class="price">￥1000</strong><a class="button" href="https://item.taobao.com/item.htm?spm=a1z10.1-c-s.w4004-18926371619.8.403b34d91c0aqI&amp;id=696617411921" target="_blank" rel="noopener noreferrer">前往购买 ↗</a></div><p class="detail-note">购买前请阅读完整说明，确认适用环境与安装要求。</p></div></section>
+
+<div class="detail-body"><article class="product-article"><header class="article-heading"><h2>商品详情</h2><nav class="article-sections" aria-label="正文目录"></nav></header><div class="markdown-body"><h2 id="0x00-脚本信息"><a href="#0x00-脚本信息" class="headerlink" title="0x00 脚本信息"></a>0x00 脚本信息</h2><table>
+<thead>
+<tr>
+<th align="center">脚本编号</th>
+<th align="left">1010</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">脚本名称</td>
+<td align="left">世界 BOSS 活动</td>
+</tr>
+<tr>
+<td align="center">脚本类型</td>
+<td align="left">活动类</td>
+</tr>
+<tr>
+<td align="center">适用系列</td>
+<td align="left">rAthena 系列</td>
+</tr>
+<tr>
+<td align="center">作者 &amp; 版权</td>
+<td align="left">CRO-Dev-Team（随缘仙境开发团队）</td>
+</tr>
+<tr>
+<td align="center">当前版本</td>
+<td align="left">v3.5</td>
+</tr>
+</tbody></table>
+<h2 id="0x10-交易方式"><a href="#0x10-交易方式" class="headerlink" title="0x10 交易方式"></a>0x10 交易方式</h2><table>
+<thead>
+<tr>
+<th align="center"><font color="red">零售价</font></th>
+<th align="left"><code>￥1000</code> (CNY)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">淘宝平台</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://item.taobao.com/item.htm?spm=a1z10.1-c-s.w4004-18926371619.8.403b34d91c0aqI&amp;id=696617411921">商品链接</a>】</td>
+</tr>
+<tr>
+<td align="center">国内转账</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">微信</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">支付宝</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">QQ</a>】</td>
+</tr>
+<tr>
+<td align="center">海外转账</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/overseas.html">WechatPay HK</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/overseas.html">Alipay HK</a>】【<a target="_blank" rel="noopener" href="https://ko-fi.com/casualragnarok/">KO-FI</a>】【Paypal (Contact Us)】</td>
+</tr>
+</tbody></table>
+<h2 id="0x20-脚本介绍"><a href="#0x20-脚本介绍" class="headerlink" title="0x20 脚本介绍"></a>0x20 脚本介绍</h2><p>召唤随机世界 Boss，击败后获得宝藏。<br>领导者有权分配或处置战利品。<br>GM 面板：信息/开始/停止/跳过/拾取模式/修改。<br>Boss HP 每增加或减少 1,500,000，附近的玩家，每 10 秒更新一次。<br>当 boss 被击败时，它将触发增加的经验和将速率降低到整个服务器 1 小时（如果启用）。</p>
+<p><img src="#"></p>
+<h2 id="0x30-实机演示"><a href="#0x30-实机演示" class="headerlink" title="0x30 实机演示"></a>0x30 实机演示</h2><iframe src="//player.bilibili.com/player.html?aid=xxxxxxxxx" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
+
+
+<h2 id="0x40-版本记录"><a href="#0x40-版本记录" class="headerlink" title="0x40 版本记录"></a>0x40 版本记录</h2><table>
+<thead>
+<tr>
+<th align="center">当前版本</th>
+<th align="left">升级内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">v3.5</td>
+<td align="left">1. 译文校对<br>2. 强化世界 BOSS 清单<br>3. 丰富奖励道具</td>
+</tr>
+</tbody></table>
+<details>
+<summary><b>历史版本记录</b></summary>
+<br>
+
+<table>
+<thead>
+<tr>
+<th align="center">历史版本</th>
+<th align="left">升级内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">v3.4</td>
+<td align="left">添加了 IP 检查</td>
+</tr>
+<tr>
+<td align="center">v3.3</td>
+<td align="left">在阵列中增加了战利品数量</td>
+</tr>
+<tr>
+<td align="center">v3.2</td>
+<td align="left">1. 改变了活动开始和宣布的方式<br>2. 固定 WorldBossRates，启用了 <code>use floating rates</code></td>
+</tr>
+<tr>
+<td align="center">v3.1</td>
+<td align="left">1. 禁用了雾效果<br>2. 活动无法启动时添加了更多通知<br>3. 在 OnMobDie 活动上添加了单元检查<br>4. 添加了 inarray 优化</td>
+</tr>
+<tr>
+<td align="center">v3.0</td>
+<td align="left">1. 添加了关闭 mapflags 的选项<br>2. 添加了更多默认值 <code>.MOB</code> 状态点<br>3. 修复随机奖励将只选择一次，以避免滥用（<code>$@WB REPAIR INDEX</code>）<br>4. 重命名了一些变量，使其更容易理解</td>
+</tr>
+<tr>
+<td align="center">v2.9</td>
+<td align="left">1. WorldBossRadar 启用/禁用选项<br>2. 增加了战利品模式 10，将所有奖励都给予所选队员<br>3. 增加了战利品模式 11，对选定的人员给予一次随机奖励</td>
+</tr>
+<tr>
+<td align="center">v2.8</td>
+<td align="left">1. 添加了 jump zero 优化<br>2. 固定 <code>WorldBossRates::OnInit</code> 首次在服务器上运行<br>3. 添加了 <code>$@WB ACCESS EXPIRE</code> 计时器。当访问阵列过期时清除它</td>
+</tr>
+<tr>
+<td align="center">v2.7</td>
+<td align="left">1. 移除了宝箱怪物<br>2. 增加了宝箱 NPC<br>3. 一次添加多个活动，但不在同一映射中<br>4. 增加战利品模式 8-9 给同一地图中的所有玩家所有/一个奖励<br>5. 在 boss 被终止活动后 1 小时内增加了两倍的服务器速率</td>
+</tr>
+<tr>
+<td align="center">v2.6</td>
+<td align="left">1. 增加了战利品模式 1，随机给一名人员一份奖励<br>2. 增加了战利品模式 4-5，对附近所有玩家及其队友给予全部/一份奖励<br>3. 增加了战利品模式 6-7，对附近所有玩家给予全部/一份奖励</td>
+</tr>
+<tr>
+<td align="center">v2.5</td>
+<td align="left">1. 增加了 NPC WorldBossRadar 来监控附近的玩家<br>2. 从宝箱中移除逃跑和完美闪避<br>3. 添加了停止活动的超时<br>4. 次要文本更改</td>
+</tr>
+<tr>
+<td align="center">v2.4</td>
+<td align="left">1. 添加了 GM 面板<br>2. 默认 mob 属性（<code>.mob 0</code>）<br>3. 同一方检查（奖励窃取）</td>
+</tr>
+<tr>
+<td align="center">v2.3</td>
+<td align="left">增加了更多战利品选项</td>
+</tr>
+<tr>
+<td align="center">v2.2</td>
+<td align="left">一些优化</td>
+</tr>
+<tr>
+<td align="center">v2.1</td>
+<td align="left">将单个随机奖励更改为随机所有奖励</td>
+</tr>
+<tr>
+<td align="center">v2.0</td>
+<td align="left">增加了奖励阵列：随机选择奖励</td>
+</tr>
+<tr>
+<td align="center">v1.0</td>
+<td align="left">创建</td>
+</tr>
+</tbody></table>
+</details>
+
+
+
+<h2 id="0x40-更多脚本"><a href="#0x40-更多脚本" class="headerlink" title="0x40 更多脚本"></a>0x40 更多脚本</h2><table>
+<thead>
+<tr>
+<th align="center">线上门店</th>
+<th align="center">传送门</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">仙境商城</td>
+<td align="center">【<a href="https://store.casualro.top/">全球直连</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.gitee.io/ro-store/">国内线路</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/ro-store/">海外线路</a>】</td>
+</tr>
+<tr>
+<td align="center">淘宝直营</td>
+<td align="center">【<a target="_blank" rel="noopener" href="https://shop198516620.taobao.com/?spm=a1z10.5-c-s.0.0.6ccd5b6aRXeJIo">缘续城</a>】</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><a href="../../../npclist/readme/">在售 NPC 脚本清单</a></p>
+</blockquote>
+<h2 id="0xFF-联系我们"><a href="#0xFF-联系我们" class="headerlink" title="0xFF 联系我们"></a>0xFF 联系我们</h2><table>
+<thead>
+<tr>
+<th align="center">联系方式</th>
+<th align="center">信息</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">QQ</td>
+<td align="center">123742030</td>
+</tr>
+<tr>
+<td align="center">QQ 群</td>
+<td align="center">198208745</td>
+</tr>
+<tr>
+<td align="center">Email</td>
+<td align="center"><a href="mailto:123742030@qq.com">123742030@qq.com</a></td>
+</tr>
+<tr>
+<td align="center">Telegram</td>
+<td align="center"><a target="_blank" rel="noopener" href="https://t.me/CasualRagnarok">https://t.me/CasualRagnarok</a></td>
+</tr>
+<tr>
+<td align="center">Discord</td>
+<td align="center"><a target="_blank" rel="noopener" href="https://discord.gg/epsZfNng">https://discord.gg/epsZfNng</a></td>
+</tr>
+<tr>
+<td align="center">Wechat</td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/contacts/CRO-CC.jpg" alt="微信客服"></td>
+</tr>
+</tbody></table>
+<script>
+        document.querySelectorAll('.github-emoji')
+          .forEach(el => {
+            if (!el.dataset.src) { return; }
+            const img = document.createElement('img');
+            img.style = 'display:none !important;';
+            img.src = el.dataset.src;
+            img.addEventListener('error', () => {
+              img.remove();
+              el.style.color = 'inherit';
+              el.style.backgroundImage = 'none';
+              el.style.background = 'none';
+            });
+            img.addEventListener('load', () => {
+              img.remove();
+            });
+            document.body.appendChild(img);
+          });
+      </script></div></article><div class="detail-rail"><aside class="detail-sidebar"><h2>快捷入口</h2><a href="/catalog/">▦ 全部商品 →</a><a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ NPC List 省流版 →</a><a href="/catalog/%E6%B4%BB%E5%8A%A8%E7%B1%BB/">活动类 · 同类脚本 →</a></aside>
+<section class="product-ad" aria-label="广告" data-ad-enabled="true">
+  <p class="product-ad-label">广告</p>
+  <div class="product-ad-frame">
+    <ins class="adsbygoogle" style="display:block;width:100%;height:100%" data-ad-client="ca-pub-4642672915857408" data-ad-slot="2059343046" data-ad-format="vertical" data-full-width-responsive="false"></ins>
+  </div>
+</section>
+
+</div></div>
+<section><div class="section-heading"><h2>✿ 同类脚本</h2></div><div class="related-grid"><article class="product-card" data-product-id="1000">
+  <a class="product-cover" href="/game/ro/npc/1000-ox/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1000.jpg" alt="OX 益智问答"><span class="cover-category">活动类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1000-ox/readme/">OX 益智问答</a></h3><p class="product-meta">#1000 <span>v1.2</span></p><p class="product-summary">所有玩家每轮听题后、在限时内抢占正确答案所属的区域，倒计时结束后，只有站在正确答案区域的玩家才能传送到下一关！谁能一站到底赢取最后的大奖呢？</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1000-ox/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1008">
+  <a class="product-cover" href="/game/ro/npc/1008-mushroom/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1008.jpg" alt="蘑菇寻宝活动"><span class="cover-category">活动类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1008-mushroom/readme/">蘑菇寻宝活动</a></h3><p class="product-meta">#1008 <span>v1.2</span></p><p class="product-summary">在随机地图中生成随机数量的蘑菇，玩家需要找到这些蘑菇并杀死它们才能获得奖品！蘑菇可能就在出其不意的草堆或缝隙中，为了赢得大奖，和队友们地毯式搜索吧！</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1008-mushroom/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1009">
+  <a class="product-cover" href="/game/ro/npc/1009-cluckers/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1009.jpg" alt="福利鸡抽奖"><span class="cover-category">活动类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1009-cluckers/readme/">福利鸡抽奖</a></h3><p class="product-meta">#1009 <span>v1.3</span></p><p class="product-summary">玩家一直点击福利鸡，有 8% 的概率获得奖品。如果没有中奖，福利鸡会令玩家陷入睡眠、冰冻、石头，昏迷状态，甚至会杀死玩家。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥68</strong><a class="small-button" href="/game/ro/npc/1009-cluckers/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1041">
+  <a class="product-cover" href="/game/ro/npc/1041-bossnia/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1041.jpg" alt="噩梦波斯尼亚"><span class="cover-category">活动类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1041-bossnia/readme/">噩梦波斯尼亚</a></h3><p class="product-meta">#1041 <span>v1.3</span></p><p class="product-summary">通过失传的古代高阶魔法、把本属于世界各地的 MVP/BOSS 分身投影到同一个区域 —— 那就是令人谈虎色变的噩梦波斯尼亚。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥58</strong><a class="small-button" href="/game/ro/npc/1041-bossnia/readme/">详情 →</a></div></div>
+</article>
+</div></section>
+</main>
+  <footer class="store-footer"><strong>随缘仙境 RO 商城</strong><p>为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。</p><a href="/catalog/">全部商品</a> · <a target="_blank" rel="noopener" href="https://npc.casualro.top/">NPC List</a></footer>
+</body>
+</html>

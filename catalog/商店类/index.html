@@ -1,0 +1,155 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>商店类 · 随缘仙境 RO 商城</title>
+  <meta name="description" content="为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。">
+  <link rel="icon" href="/images/store/favicon.svg">
+  <link rel="stylesheet" href="https://repos.casualro.top/shared/chrome.css">
+  <link rel="stylesheet" href="/store.css?v=ee2a3351d0d2">
+  <script defer src="/store.js?v=d8eb7437e6ab"></script>
+  
+  <meta name="store-image-cdn" content="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master" data-root="/">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <script>
+    document.addEventListener('error', function(event) {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement)) return;
+      const setting = document.querySelector('meta[name="store-image-cdn"]');
+      const prefix = setting.content + '/';
+      const source = image.currentSrc || image.src;
+      if (source.startsWith(prefix)) {
+        image.removeAttribute('srcset');
+        image.src = setting.dataset.root + source.slice(prefix.length);
+      }
+    }, true);
+  </script>
+  
+<meta name="generator" content="Hexo 5.1.1"><link rel="alternate" href="/atom.xml" title="仙境商城" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css">
+<link rel="stylesheet" href="/css/prism-line-numbers.css" type="text/css"></head>
+<body data-products-url="/store-products.json" data-root="/">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="header"></header><script defer data-site="store" data-mode="navigation" src="https://repos.casualro.top/shared/site.js"></script>
+  <header class="store-masthead" style="background-image:url('https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png')" data-background-origin="/images/store/hero-sakura.png" data-background-cdn="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png">
+    <a class="store-brand" href="/"><img src="/images/store/favicon.svg" alt="" width="56" height="56"><span><strong>随缘仙境 RO 商城</strong><small>Ragnarok Online · NPC Script Store</small></span></a>
+    <a class="home-link" target="_blank" rel="noopener" href="https://casualro.top/">返回官网 ↗</a>
+  </header>
+  <nav class="store-navigation" aria-label="商城导航">
+    <a href="/" >⌂ 首页</a>
+    <a href="/catalog/">▦ 全部商品</a>
+    <a href="/catalog/?sort=updated">◷ 最近更新</a>
+    <a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ 省流版清单（NPC List）↗</a>
+    <form action="/catalog/" role="search"><label class="sr-only" for="store-search">搜索商品编号、名称或功能</label><input id="store-search" type="search" name="q" placeholder="搜索商品编号、名称或功能…"><button aria-label="搜索">⌕</button></form>
+  </nav>
+  <main id="main" class="store-main">
+<p class="breadcrumbs"><a href="/">首页</a> › 商品分类 › 商店类</p>
+<div class="store-workspace catalog-workspace" data-catalog data-category="商店类">
+<aside class="store-sidebar">
+  <h2>✿ 商品分类</h2>
+  <nav aria-label="商品分类"><a href="/catalog/" >全部商品 <span>119</span></a>
+  <a href="/catalog/%E5%95%86%E5%BA%97%E7%B1%BB/" aria-current="page">商店类<span>22</span></a><a href="/catalog/%E5%8A%9F%E8%83%BD%E7%B1%BB/" >功能类<span>33</span></a><a href="/catalog/%E6%89%A9%E5%B1%95%E5%8C%85/" >扩展包<span>7</span></a><a href="/catalog/%E4%BC%A0%E9%80%81%E7%B1%BB/" >传送类<span>11</span></a><a href="/catalog/%E6%B4%BB%E5%8A%A8%E7%B1%BB/" >活动类<span>5</span></a><a href="/catalog/%E5%89%AF%E6%9C%AC%E7%B1%BB/" >副本类<span>21</span></a><a href="/catalog/%E4%BB%BB%E5%8A%A1%E7%B1%BB/" >任务类<span>10</span></a><a href="/catalog/%E5%91%BD%E4%BB%A4%E7%B1%BB/" >命令类<span>2</span></a><a href="/catalog/%E7%AE%A1%E7%90%86%E7%B1%BB/" >管理类<span>3</span></a><a href="/catalog/%E8%A7%A6%E5%8F%91%E5%99%A8/" >触发器<span>5</span></a></nav>
+  <details class="catalog-filter-panel" open><summary>价格与适用系列筛选 <span aria-hidden="true">⌄</span></summary><form id="catalog-filters"><h3>快速筛选</h3><label>适用系列<select name="series"><option value="">全部系列</option><option>rAthena 系列</option></select></label><fieldset><legend>价格区间（元）</legend><div class="price-range"><label><span class="sr-only">最低价格</span><input name="min" type="number" min="0" step="0.01" placeholder="最低"></label><span>—</span><label><span class="sr-only">最高价格</span><input name="max" type="number" min="0" step="0.01" placeholder="最高"></label></div></fieldset><button class="button" type="submit">筛选商品</button><button class="reset-button" type="reset">清除筛选</button></form></details>
+</aside>
+
+<section class="store-content"><header class="catalog-heading"><div><span class="eyebrow">SCRIPT COLLECTION</span><h1>商店类</h1><p>按编号、功能与适用系列，找到需要的脚本。</p></div><a class="button" target="_blank" rel="noopener" href="https://npc.casualro.top/">省流版清单 ↗</a></header>
+<form class="catalog-toolbar" id="catalog-toolbar"><label><span class="sr-only">搜索商品</span><input type="search" name="q" placeholder="搜索编号、名称或功能"></label><label>排序 <select name="sort"><option value="created">最新上架</option><option value="updated">最近更新</option><option value="price-asc">价格从低到高</option><option value="price-desc">价格从高到低</option><option value="id">商品编号</option></select></label><button class="small-button" type="submit">搜索</button></form>
+<p class="result-count" aria-live="polite">共 22 款商品</p>
+<noscript><p>以下展示本分类全部商品；启用 JavaScript 可搜索、筛选及分页。</p></noscript>
+<div class="product-grid catalog-products"><article class="product-card" data-product-id="1047">
+  <a class="product-cover" href="/game/ro/npc/1047-acccashshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1047.jpg" alt="稀有饰品商人"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1047-acccashshop/readme/">稀有饰品商人</a></h3><p class="product-meta">#1047 <span>v1.0</span></p><p class="product-summary">出售全职业通用的稀有饰品商人，搭配职业套装使用。脚本特色在于抛弃了 id:price 列表的商店语法，可以快速定位并修改特定道具。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥8</strong><a class="small-button" href="/game/ro/npc/1047-acccashshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1048">
+  <a class="product-cover" href="/game/ro/npc/1048-cashpointatm/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1048.jpg" alt="商城点券 ATM"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1048-cashpointatm/readme/">商城点券 ATM</a></h3><p class="product-meta">#1048 <span>v1.0</span></p><p class="product-summary">玩家可以通过 ATM 从自己账户中对 Cash 点数和 Kafra 点数进行余额查询或提现，兑换成等值票券以便和其他玩家交易。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1048-cashpointatm/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1049">
+  <a class="product-cover" href="/game/ro/npc/1049-jobsuitshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1049.jpg" alt="职业套装广场"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1049-jobsuitshop/readme/">职业套装广场</a></h3><p class="product-meta">#1049 <span>v1.0</span></p><p class="product-summary">职业套装广场，汇聚了所有职业从一转到四转的大部分套装（乐园团、伊甸园、封印、奔跑、巨神蛇、诅咒、天龙、幻影、帝国、OS、英雄LT、守护者、超时空等）、共 807 件在售，方便玩家选购</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥888</strong><a class="small-button" href="/game/ro/npc/1049-jobsuitshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1050">
+  <a class="product-cover" href="/game/ro/npc/1050-jobitemshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1050.jpg" alt="职业道具商店街"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1050-jobitemshop/readme/">职业道具商店街</a></h3><p class="product-meta">#1050 <span>v1.0</span></p><p class="product-summary">职业道具商店街，分门别类出售某一类职阶的职业道具（剑士道具、魔法师道具、弓箭手道具、服侍道具、商人道具、盗贼道具、神枪手道具、跆拳道道具、召唤师道具）</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥198</strong><a class="small-button" href="/game/ro/npc/1050-jobitemshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1051">
+  <a class="product-cover" href="/game/ro/npc/1051-jobequipshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1051.jpg" alt="职业装备商店街"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1051-jobequipshop/readme/">职业装备商店街</a></h3><p class="product-meta">#1051 <span>v1.0</span></p><p class="product-summary">职业装备商店街，分门别类出售某一类职阶专属的套装（通用套装、剑士套装、魔法师套装、弓箭手套装、服侍套装、商人套装、盗贼套装、神枪手套装、跆拳道套装、召唤师套装）</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥98</strong><a class="small-button" href="/game/ro/npc/1051-jobequipshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1052">
+  <a class="product-cover" href="/game/ro/npc/1052-jobweaponshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1052.jpg" alt="职业武器商店"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1052-jobweaponshop/readme/">职业武器商店</a></h3><p class="product-meta">#1052 <span>v1.0</span></p><p class="product-summary">职业武器商店，出售某一系列的全职业装备：深红系列、颤栗系列、无限系列、邪心系列、忏悔者系列</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1052-jobweaponshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1053">
+  <a class="product-cover" href="/game/ro/npc/1053-cookingshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1053.jpg" alt="料理商店"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1053-cookingshop/readme/">料理商店</a></h3><p class="product-meta">#1053 <span>v1.0</span></p><p class="product-summary">出售料理器具、料理书、+1 ~ +9 料理的商人（+10 料理需要去掉代码注释，默认不卖）。脚本特色在于抛弃了 id:price 列表的商店语法，可以快速定位并修改特定道具。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥28</strong><a class="small-button" href="/game/ro/npc/1053-cookingshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1054">
+  <a class="product-cover" href="/game/ro/npc/1054-enchantcashshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1054.jpg" alt="时装附魔石商店"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1054-enchantcashshop/readme/">时装附魔石商店</a></h3><p class="product-meta">#1054 <span>v1.0</span></p><p class="product-summary">时装附魔石盒隐藏商店，可随机抽取时装附魔石。脚本特色在于抛弃了 id:price 列表的商店语法，可以快速定位并修改特定道具。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥18</strong><a class="small-button" href="/game/ro/npc/1054-enchantcashshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1055">
+  <a class="product-cover" href="/game/ro/npc/1055-fashioncashshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1055.jpg" alt="潮流时装街"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1055-fashioncashshop/readme/">潮流时装街</a></h3><p class="product-meta">#1055 <span>v1.0</span></p><p class="product-summary">潮流时装街，集合了所有类型的时装商店（发型、妆容、翅膀、背饰、光环、挂件、头上、头中、头下），共 1399 件时装在售，方便玩家选购。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥648</strong><a class="small-button" href="/game/ro/npc/1055-fashioncashshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1056">
+  <a class="product-cover" href="/game/ro/npc/1056-garbagecollector/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1056.jpg" alt="富可敌国的城主（任务商店）"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1056-garbagecollector/readme/">富可敌国的城主（任务商店）</a></h3><p class="product-meta">#1056 <span>v1.0</span></p><p class="product-summary">易于配置的、动态的任务商店：用于回收玩家身上没用的废品、交换为其他有价值的东西。支持多种类型的商店： Zeny 商店、Cash 商店、以物易物商店。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥88</strong><a class="small-button" href="/game/ro/npc/1056-garbagecollector/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1057">
+  <a class="product-cover" href="/game/ro/npc/1057-headhighendcashshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1057.jpg" alt="高档头饰商店街"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1057-headhighendcashshop/readme/">高档头饰商店街</a></h3><p class="product-meta">#1057 <span>v1.0</span></p><p class="product-summary">高档头饰商店街，集合了当前版本的高档头饰（包括头上、头中、头下）、共 123 件在售，方便玩家选购</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥128</strong><a class="small-button" href="/game/ro/npc/1057-headhighendcashshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1058">
+  <a class="product-cover" href="/game/ro/npc/1058-headprecashshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1058.jpg" alt="复兴前头饰商店街"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1058-headprecashshop/readme/">复兴前头饰商店街</a></h3><p class="product-meta">#1058 <span>v1.0</span></p><p class="product-summary">复兴前头饰商店街，集合了复兴前版本的头饰（包括头上、头中、头下）、共 791 件在售，方便玩家选购</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥348</strong><a class="small-button" href="/game/ro/npc/1058-headprecashshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1059">
+  <a class="product-cover" href="/game/ro/npc/1059-headspecialcashshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1059.jpg" alt="特殊装备商店街"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1059-headspecialcashshop/readme/">特殊装备商店街</a></h3><p class="product-meta">#1059 <span>v1.0</span></p><p class="product-summary">特殊装备商店街，整合了多种特殊功能的装备商店（BOSS系列、黄道十二宫、强化系列、庆典活动、晚祷钟、PVP对人宝具、PVE对人宝具、PVE对BOSS宝具），共 405 件时装在售，方便玩家选购。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥348</strong><a class="small-button" href="/game/ro/npc/1059-headspecialcashshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1060">
+  <a class="product-cover" href="/game/ro/npc/1060-mujishop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1060.jpg" alt="无良印品（杂货商店）"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1060-mujishop/readme/">无良印品（杂货商店）</a></h3><p class="product-meta">#1060 <span>v1.0</span></p><p class="product-summary">著名品牌【无良印品】杂货店，专售冒险者旅行的必需品。脚本特色在于抛弃了 id:price 列表的商店语法，可以快速定位并修改特定道具。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1060-mujishop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1061">
+  <a class="product-cover" href="/game/ro/npc/1061-petshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1061.jpg" alt="宠物装备商店"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1061-petshop/readme/">宠物装备商店</a></h3><p class="product-meta">#1061 <span>v1.0</span></p><p class="product-summary">宠物装备专营店，可以从中找到所有宠物的装备。脚本特色在于抛弃了 id:price 列表的商店语法，可以快速定位并修改特定道具。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1061-petshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1062">
+  <a class="product-cover" href="/game/ro/npc/1062-reelshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1062.jpg" alt="卷轴商店"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1062-reelshop/readme/">卷轴商店</a></h3><p class="product-meta">#1062 <span>v1.0</span></p><p class="product-summary">包罗万象的卷轴专营店、卷轴不再是忍者的专利：变身卷轴、技能卷轴、BUFF 卷轴（个人/队伍）、DEBUFF 卷轴、属性转换卷轴</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥28</strong><a class="small-button" href="/game/ro/npc/1062-reelshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1063">
+  <a class="product-cover" href="/game/ro/npc/1063-rentshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1063.jpg" alt="蒲原出租屋（租赁商店）"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1063-rentshop/readme/">蒲原出租屋（租赁商店）</a></h3><p class="product-meta">#1063 <span>v1.0</span></p><p class="product-summary">神秘人开设的【蒲原商店】，专门租赁限时道具给冒险者，租赁货币使用 P 点（Kafra 点券）。脚本特色在于抛弃了 id:price 列表的商店语法，可以快速定位并修改特定道具。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1063-rentshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1064">
+  <a class="product-cover" href="/game/ro/npc/1064-shadowjobshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1064.jpg" alt="职业影之套装商店"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1064-shadowjobshop/readme/">职业影之套装商店</a></h3><p class="product-meta">#1064 <span>v1.0</span></p><p class="product-summary">影之套装，即套在装备上的装备，可以为装备提供更多能力提升的可能性。此为涵盖了 11 种职阶的影之套装任务商店，根据对应职业技能的特性起到特化增益作用。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥198</strong><a class="small-button" href="/game/ro/npc/1064-shadowjobshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1065">
+  <a class="product-cover" href="/game/ro/npc/1065-shadowsuitshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1065.jpg" alt="通用影之套装商店"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1065-shadowsuitshop/readme/">通用影之套装商店</a></h3><p class="product-meta">#1065 <span>v1.0</span></p><p class="product-summary">影之套装，即套在装备上的装备，可以为装备提供更多能力提升的可能性。此为专精 25 个系列的词条能力的影之套装任务商店，根据某个能力方向起到特化增益作用。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥198</strong><a class="small-button" href="/game/ro/npc/1065-shadowsuitshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1066">
+  <a class="product-cover" href="/game/ro/npc/1066-worryfreecashshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1066.jpg" alt="解忧杂货铺（cash 杂货商店）"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1066-worryfreecashshop/readme/">解忧杂货铺（cash 杂货商店）</a></h3><p class="product-meta">#1066 <span>v1.0</span></p><p class="product-summary">解忧杂货铺，使用 C 点（Cash 点券）交易的杂货铺，店内道具均是精品中的精品。脚本特色在于抛弃了 id:price 列表的商店语法，可以快速定位并修改特定道具。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1066-worryfreecashshop/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1096">
+  <a class="product-cover" href="/game/ro/npc/1096-dealerupdate/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1096.jpg" alt="官方道具商人"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1096-dealerupdate/readme/">官方道具商人</a></h3><p class="product-meta">#1096 <span>v1.0</span></p><p class="product-summary">官方原版中分布在各地（城市和野外）的道具商人，和价格一样普通、无任何特别之处。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥2</strong><a class="small-button" href="/game/ro/npc/1096-dealerupdate/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1105">
+  <a class="product-cover" href="/game/ro/npc/1105-peteggshop/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1105.jpg" alt="宠物饲育屋"><span class="cover-category">商店类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1105-peteggshop/readme/">宠物饲育屋</a></h3><p class="product-meta">#1105 <span>v1.0</span></p><p class="product-summary">宠物饲育屋，寄养了各色宠物蛋的商店。不同种类的宠物可以为玩家附加不同的增益，当亲密度提升到一定高度时甚至可以协同战斗。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1105-peteggshop/readme/">详情 →</a></div></div>
+</article>
+</div>
+<nav class="catalog-pagination" aria-label="商品分页"></nav>
+</section></div>
+</main>
+  <footer class="store-footer"><strong>随缘仙境 RO 商城</strong><p>为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。</p><a href="/catalog/">全部商品</a> · <a target="_blank" rel="noopener" href="https://npc.casualro.top/">NPC List</a></footer>
+</body>
+</html>

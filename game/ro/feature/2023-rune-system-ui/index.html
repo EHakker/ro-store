@@ -1,0 +1,176 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>「RO 新特性」2023 符文石碑界面 · 随缘仙境 RO 商城</title>
+  <meta name="description" content="KRO 在 202308 已经发布了新的符文石碑系统，此系统允许：卡片分解符文、生成/升级符文石碑、激活相关书籍增加符文石碑效果">
+  <link rel="icon" href="/images/store/favicon.svg">
+  <link rel="stylesheet" href="https://repos.casualro.top/shared/chrome.css">
+  <link rel="stylesheet" href="/store.css?v=ee2a3351d0d2">
+  <script defer src="/store.js?v=d8eb7437e6ab"></script>
+  
+  <meta name="store-image-cdn" content="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master" data-root="/">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <script>
+    document.addEventListener('error', function(event) {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement)) return;
+      const setting = document.querySelector('meta[name="store-image-cdn"]');
+      const prefix = setting.content + '/';
+      const source = image.currentSrc || image.src;
+      if (source.startsWith(prefix)) {
+        image.removeAttribute('srcset');
+        image.src = setting.dataset.root + source.slice(prefix.length);
+      }
+    }, true);
+  </script>
+  
+<meta name="generator" content="Hexo 5.1.1"><link rel="alternate" href="/atom.xml" title="仙境商城" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css">
+<link rel="stylesheet" href="/css/prism-line-numbers.css" type="text/css"></head>
+<body data-products-url="/store-products.json" data-root="/">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="header"></header><script defer data-site="store" data-mode="navigation" src="https://repos.casualro.top/shared/site.js"></script>
+  <header class="store-masthead" style="background-image:url('https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png')" data-background-origin="/images/store/hero-sakura.png" data-background-cdn="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png">
+    <a class="store-brand" href="/"><img src="/images/store/favicon.svg" alt="" width="56" height="56"><span><strong>随缘仙境 RO 商城</strong><small>Ragnarok Online · NPC Script Store</small></span></a>
+    <a class="home-link" target="_blank" rel="noopener" href="https://casualro.top/">返回官网 ↗</a>
+  </header>
+  <nav class="store-navigation" aria-label="商城导航">
+    <a href="/" >⌂ 首页</a>
+    <a href="/catalog/">▦ 全部商品</a>
+    <a href="/catalog/?sort=updated">◷ 最近更新</a>
+    <a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ 省流版清单（NPC List）↗</a>
+    <form action="/catalog/" role="search"><label class="sr-only" for="store-search">搜索商品编号、名称或功能</label><input id="store-search" type="search" name="q" placeholder="搜索商品编号、名称或功能…"><button aria-label="搜索">⌕</button></form>
+  </nav>
+  <main id="main" class="store-main">
+
+<div class="detail-body"><article class="product-article"><header class="article-heading"><h2>「RO 新特性」2023 符文石碑界面</h2><nav class="article-sections" aria-label="正文目录"></nav></header><div class="markdown-body"><h2 id="0x00-资源预览"><a href="#0x00-资源预览" class="headerlink" title="0x00 资源预览"></a>0x00 资源预览</h2><iframe src="https://player.bilibili.com/player.html?autoplay=0&amp;bvid=BV1xy421Y7YX" width="100%" height="460" title="新符文系统界面 - 202308" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="true">
+</iframe>
+
+
+
+<h2 id="0x10-交易方式"><a href="#0x10-交易方式" class="headerlink" title="0x10 交易方式"></a>0x10 交易方式</h2><table>
+<thead>
+<tr>
+<th align="center"><font color="red">零售价</font></th>
+<th align="left"><code>￥2688</code> (CNY)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">淘宝平台</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://item.taobao.com/item.htm?ft=t&amp;id=766961454726&amp;spm=a21dvs.23580594.0.0.6781645ejUmMoc">商品链接</a>】</td>
+</tr>
+<tr>
+<td align="center">国内转账</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">微信</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">支付宝</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">QQ</a>】</td>
+</tr>
+<tr>
+<td align="center">海外转账</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/overseas.html">WechatPay HK</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/overseas.html">Alipay HK</a>】【<a target="_blank" rel="noopener" href="https://ko-fi.com/casualragnarok/">KO-FI</a>】【Paypal (Contact Us)】</td>
+</tr>
+</tbody></table>
+<h2 id="0x20-内容介绍"><a href="#0x20-内容介绍" class="headerlink" title="0x20 内容介绍"></a>0x20 内容介绍</h2><p>KRO 在 202308 已经发布了新的符文石碑系统，此系统允许您进行如下操作：</p>
+<h3 id="0x21-将卡片分解成符文"><a href="#0x21-将卡片分解成符文" class="headerlink" title="0x21 将卡片分解成符文"></a>0x21 将卡片分解成符文</h3><p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-rune-system-ui/04.jpg"><br><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-rune-system-ui/05.jpg"></p>
+<h3 id="0x22-生成一个带有特定效果的激活状态的符文石碑"><a href="#0x22-生成一个带有特定效果的激活状态的符文石碑" class="headerlink" title="0x22 生成一个带有特定效果的激活状态的符文石碑"></a>0x22 生成一个带有特定效果的激活状态的符文石碑</h3><p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-rune-system-ui/01.jpg"></p>
+<h3 id="0x23-升级符文石碑"><a href="#0x23-升级符文石碑" class="headerlink" title="0x23 升级符文石碑"></a>0x23 升级符文石碑</h3><p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-rune-system-ui/02.jpg"></p>
+<h3 id="0x24-通过激活与符文石碑相关的书籍来增加效果数量"><a href="#0x24-通过激活与符文石碑相关的书籍来增加效果数量" class="headerlink" title="0x24 通过激活与符文石碑相关的书籍来增加效果数量"></a>0x24 通过激活与符文石碑相关的书籍来增加效果数量</h3><p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-rune-system-ui/03.jpg"></p>
+<h2 id="0x30-安装文件预览"><a href="#0x30-安装文件预览" class="headerlink" title="0x30 安装文件预览"></a>0x30 安装文件预览</h2><ul>
+<li>数据库： <code>Rune.sql</code></li>
+<li>rAthena 变更内容（含源码和 yml 等）： <code>RuneUI.diff</code></li>
+<li>符文界面图档： <code>rune_ui.grf</code></li>
+</ul>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-rune-system-ui/06.jpg"></p>
+<h2 id="0x40-安装要求"><a href="#0x40-安装要求" class="headerlink" title="0x40 安装要求"></a>0x40 安装要求</h2><ul>
+<li>由于涉及服务端源码变更：<ul>
+<li>您必须具备服务端源码编译权限（最好是 rAthena 系列，其他类型未测试）</li>
+<li>您本人或您的团队中需要有开发者（各个服务端的有差异，我们暂不提供源码合并服务，您需要自己合并代码）</li>
+</ul>
+</li>
+<li>客户端版本需要大于 20230802（目前 Nemo 暂未公开 2023 Ragexe，需要您额外联系 Nemo 购买）</li>
+</ul>
+<h2 id="0x50-其他说明"><a href="#0x50-其他说明" class="headerlink" title="0x50 其他说明"></a>0x50 其他说明</h2><p>图档为原版素材，未经二次修改（如果有汉化需求，需要您亲自修改）</p>
+<h2 id="0x60-资源下载"><a href="#0x60-资源下载" class="headerlink" title="0x60 资源下载"></a>0x60 资源下载</h2><ul>
+<li>腾讯微云： <a target="_blank" rel="noopener" href="https://share.weiyun.com/fxOESkL4">https://share.weiyun.com/fxOESkL4</a></li>
+<li>扫码下载：</li>
+</ul>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-rune-system-ui/07.png"></p>
+<blockquote>
+<p>解压密码请付款后联系客服获取</p>
+</blockquote>
+<h2 id="0x70-更多内容"><a href="#0x70-更多内容" class="headerlink" title="0x70 更多内容"></a>0x70 更多内容</h2><table>
+<thead>
+<tr>
+<th align="center">线上门店</th>
+<th align="center">传送门</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">仙境商城</td>
+<td align="center">【<a href="https://store.casualro.top/">全球直连</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.gitee.io/ro-store/">国内线路</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/ro-store/">海外线路</a>】</td>
+</tr>
+<tr>
+<td align="center">淘宝直营</td>
+<td align="center">【<a target="_blank" rel="noopener" href="https://shop198516620.taobao.com/?spm=a1z10.5-c-s.0.0.6ccd5b6aRXeJIo">缘续城</a>】</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><a href="../../../npclist/readme/">在售 NPC 脚本清单</a></p>
+</blockquote>
+<h2 id="0xFF-联系我们"><a href="#0xFF-联系我们" class="headerlink" title="0xFF 联系我们"></a>0xFF 联系我们</h2><table>
+<thead>
+<tr>
+<th align="center">联系方式</th>
+<th align="center">信息</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">QQ</td>
+<td align="center">123742030</td>
+</tr>
+<tr>
+<td align="center">QQ 群</td>
+<td align="center">198208745</td>
+</tr>
+<tr>
+<td align="center">Email</td>
+<td align="center"><a href="mailto:123742030@qq.com">123742030@qq.com</a></td>
+</tr>
+<tr>
+<td align="center">Telegram</td>
+<td align="center"><a target="_blank" rel="noopener" href="https://t.me/CasualRagnarok">https://t.me/CasualRagnarok</a></td>
+</tr>
+<tr>
+<td align="center">Discord</td>
+<td align="center"><a target="_blank" rel="noopener" href="https://discord.gg/epsZfNng">https://discord.gg/epsZfNng</a></td>
+</tr>
+<tr>
+<td align="center">Wechat</td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/contacts/CRO-CC.jpg" alt="微信客服"></td>
+</tr>
+</tbody></table>
+<script>
+        document.querySelectorAll('.github-emoji')
+          .forEach(el => {
+            if (!el.dataset.src) { return; }
+            const img = document.createElement('img');
+            img.style = 'display:none !important;';
+            img.src = el.dataset.src;
+            img.addEventListener('error', () => {
+              img.remove();
+              el.style.color = 'inherit';
+              el.style.backgroundImage = 'none';
+              el.style.background = 'none';
+            });
+            img.addEventListener('load', () => {
+              img.remove();
+            });
+            document.body.appendChild(img);
+          });
+      </script></div></article><div class="detail-rail"><aside class="detail-sidebar"><h2>快捷入口</h2><a href="/catalog/">▦ 全部商品 →</a><a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ NPC List 省流版 →</a></aside></div></div>
+
+</main>
+  <footer class="store-footer"><strong>随缘仙境 RO 商城</strong><p>为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。</p><a href="/catalog/">全部商品</a> · <a target="_blank" rel="noopener" href="https://npc.casualro.top/">NPC List</a></footer>
+</body>
+</html>

@@ -1,0 +1,238 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>「RO 新特性」2023 Ragexe（WARP 定制版） · 随缘仙境 RO 商城</title>
+  <meta name="description" content="KRO 202308 的客户端，支持 符文石碑系统 和 新表情系统。由于对比往年改动太大，需要 KRO 2023-04-04 的完整客户端支持，同时服务端封包版本需修改为 20230809。">
+  <link rel="icon" href="/images/store/favicon.svg">
+  <link rel="stylesheet" href="https://repos.casualro.top/shared/chrome.css">
+  <link rel="stylesheet" href="/store.css?v=ee2a3351d0d2">
+  <script defer src="/store.js?v=d8eb7437e6ab"></script>
+  
+  <meta name="store-image-cdn" content="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master" data-root="/">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <script>
+    document.addEventListener('error', function(event) {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement)) return;
+      const setting = document.querySelector('meta[name="store-image-cdn"]');
+      const prefix = setting.content + '/';
+      const source = image.currentSrc || image.src;
+      if (source.startsWith(prefix)) {
+        image.removeAttribute('srcset');
+        image.src = setting.dataset.root + source.slice(prefix.length);
+      }
+    }, true);
+  </script>
+  
+<meta name="generator" content="Hexo 5.1.1"><link rel="alternate" href="/atom.xml" title="仙境商城" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css">
+<link rel="stylesheet" href="/css/prism-line-numbers.css" type="text/css"></head>
+<body data-products-url="/store-products.json" data-root="/">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="header"></header><script defer data-site="store" data-mode="navigation" src="https://repos.casualro.top/shared/site.js"></script>
+  <header class="store-masthead" style="background-image:url('https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png')" data-background-origin="/images/store/hero-sakura.png" data-background-cdn="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png">
+    <a class="store-brand" href="/"><img src="/images/store/favicon.svg" alt="" width="56" height="56"><span><strong>随缘仙境 RO 商城</strong><small>Ragnarok Online · NPC Script Store</small></span></a>
+    <a class="home-link" target="_blank" rel="noopener" href="https://casualro.top/">返回官网 ↗</a>
+  </header>
+  <nav class="store-navigation" aria-label="商城导航">
+    <a href="/" >⌂ 首页</a>
+    <a href="/catalog/">▦ 全部商品</a>
+    <a href="/catalog/?sort=updated">◷ 最近更新</a>
+    <a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ 省流版清单（NPC List）↗</a>
+    <form action="/catalog/" role="search"><label class="sr-only" for="store-search">搜索商品编号、名称或功能</label><input id="store-search" type="search" name="q" placeholder="搜索商品编号、名称或功能…"><button aria-label="搜索">⌕</button></form>
+  </nav>
+  <main id="main" class="store-main">
+
+<div class="detail-body"><article class="product-article"><header class="article-heading"><h2>「RO 新特性」2023 Ragexe（WARP 定制版）</h2><nav class="article-sections" aria-label="正文目录"></nav></header><div class="markdown-body"><h2 id="0x00-资源预览"><a href="#0x00-资源预览" class="headerlink" title="0x00 资源预览"></a>0x00 资源预览</h2><p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/00.jpg"></p>
+<p>此为 KRO-2023 客户端 DIFF 资源包，内容包括：</p>
+<table>
+<thead>
+<tr>
+<th align="left">资源名称</th>
+<th align="left">说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">01-WarpEdition</td>
+<td align="left">2023 配套的 DIFF 工具，非开源定制版</td>
+</tr>
+<tr>
+<td align="left">02-KRO-2023-Ragexe 原胚</td>
+<td align="left">配套的客户端原胚，封包版本 2023-08-09，<strong>没有绑定机器码</strong></td>
+</tr>
+<tr>
+<td align="left">03-Warp DIFF 示例存档</td>
+<td align="left">使用 WARP DIFF 后的示例文件，可以加载 yml 存档文件后、再按需修改</td>
+</tr>
+<tr>
+<td align="left">04-GRF自动打包</td>
+<td align="left">赠送的小工具： 可以一键打包 data 目录为 grf</td>
+</tr>
+<tr>
+<td align="left">05-exe图标更换工具</td>
+<td align="left">赠送的小工具： 可以更换 exe 的 ico 图标</td>
+</tr>
+</tbody></table>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/01.jpg" alt="WARP DIFF 示意图"></p>
+<h2 id="0x10-交易方式"><a href="#0x10-交易方式" class="headerlink" title="0x10 交易方式"></a>0x10 交易方式</h2><table>
+<thead>
+<tr>
+<th align="center"><font color="red">零售价</font></th>
+<th align="left"><code>￥988</code> (CNY)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">淘宝平台</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://item.taobao.com/item.htm?id=766960026392">商品链接</a>】</td>
+</tr>
+<tr>
+<td align="center">国内转账</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">微信</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">支付宝</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/mainland.html">QQ</a>】</td>
+</tr>
+<tr>
+<td align="center">海外转账</td>
+<td align="left">【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/overseas.html">WechatPay HK</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/payment/overseas.html">Alipay HK</a>】【<a target="_blank" rel="noopener" href="https://ko-fi.com/casualragnarok/">KO-FI</a>】【Paypal (Contact Us)】</td>
+</tr>
+</tbody></table>
+<h2 id="0x20-资源文件介绍"><a href="#0x20-资源文件介绍" class="headerlink" title="0x20 资源文件介绍"></a>0x20 资源文件介绍</h2><h3 id="0x21-WarpEdition"><a href="#0x21-WarpEdition" class="headerlink" title="0x21 WarpEdition"></a>0x21 WarpEdition</h3><p>与 2023 Ragexe 原胚配套的 DIFF 工具，<strong>此版本为定制版，不要丢失</strong>。</p>
+<p>双击目录下的 <code>WARP.exe.bat</code> 即可启动 WARP。</p>
+<blockquote>
+<p>注意 Github 的开源版是无法对 2023 Ragexe 进行 Patch 的。 </p>
+</blockquote>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/03.jpg"></p>
+<h3 id="0x22-KRO-2023-Ragexe-原胚"><a href="#0x22-KRO-2023-Ragexe-原胚" class="headerlink" title="0x22 KRO-2023-Ragexe 原胚"></a>0x22 KRO-2023-Ragexe 原胚</h3><p>只有一个文件 <code>2023-08-09_Ragexe_1691540813.exe</code>，这就是原胚，封包版本为 2023-08-09，与 WarpEdition 配套使用。</p>
+<blockquote>
+<p>WARP 的 DIFF 教程详见《<a target="_blank" rel="noopener" href="https://exp-blog.com/game/ro/cong-yi-kai-shi-diff-ragnarok-deng-ru-qi-jiao-cheng/">从一开始 DIFF Ragnarok 登入器教程（WARP 版）</a>》</p>
+</blockquote>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/05.jpg"></p>
+<h3 id="0x23-Warp-DIFF-示例存档"><a href="#0x23-Warp-DIFF-示例存档" class="headerlink" title="0x23 Warp DIFF 示例存档"></a>0x23 Warp DIFF 示例存档</h3><p>此目录为赠送目录，内有 2 个主要文件：</p>
+<ul>
+<li><code>2024-08-21.yml</code>: 用于参考的 Patch 存档文件，可以通过 WARP 的 Load Session File 加载存档</li>
+<li><code>Ragexe_2023-08-17_patched.exe</code>： 已经 DIFF 完成的 exe 文件，放到 2023 客户端中可执行</li>
+</ul>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/06.jpg"></p>
+<h3 id="0x24-GRF-自动打包工具"><a href="#0x24-GRF-自动打包工具" class="headerlink" title="0x24 GRF 自动打包工具"></a>0x24 GRF 自动打包工具</h3><p>此为赠送的小工具，可以一键打包 data 目录为 grf。</p>
+<p>使用方式很简单，只需要复制 GrfCL 目录和 auto_make_GRF.bat 到 RO 客户端根目录即可。</p>
+<blockquote>
+<p>下文会提到这个工具的作用</p>
+</blockquote>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/07.jpg"></p>
+<h3 id="0x25-exe-图标更换工具"><a href="#0x25-exe-图标更换工具" class="headerlink" title="0x25 exe 图标更换工具"></a>0x25 exe 图标更换工具</h3><p>此为赠送的小工具，可以替换 exe 文件的 ico 图标。</p>
+<blockquote>
+<p>下文会提到这个工具的作用</p>
+</blockquote>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/08.jpg"></p>
+<h2 id="0x30-安装要求"><a href="#0x30-安装要求" class="headerlink" title="0x30 安装要求"></a>0x30 安装要求</h2><p>2023 Ragexe 最低需要 KRO 完整客户端 2023-04-04 支持。</p>
+<p>完整客户端（已脱壳）下载地址： <a target="_blank" rel="noopener" href="https://rathena.org/board/topic/106413-kro-full-client-2023-04-04-includes-bgm-rsu/">rAthena BBS</a></p>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/09.jpg"></p>
+<h2 id="0x40-2023-WARP-与-2022-Nemo-DIFF-的区别"><a href="#0x40-2023-WARP-与-2022-Nemo-DIFF-的区别" class="headerlink" title="0x40 2023-WARP 与 2022-Nemo DIFF 的区别"></a>0x40 2023-WARP 与 2022-Nemo DIFF 的区别</h2><p>相比 2022-Nemo 版本的 Ragexe，其实 2023-WARP 版本存在一些不少改动。</p>
+<p>虽然不影响玩家使用，但是影响使用习惯，在此特意说明一下：</p>
+<h3 id="0x41-优点"><a href="#0x41-优点" class="headerlink" title="0x41 优点"></a>0x41 优点</h3><ul>
+<li>WARP 原胚本身<strong>无机器码绑定</strong></li>
+<li>支持【<a href="../2023-rune-system-ui/">符文石碑系统</a>】（相关资源包需额外购买）</li>
+<li>支持【<a href="../2023-emote-system-ui/">新表情系统</a>】（相关资源包需额外购买）</li>
+<li>支持配置字体大小、且支持引用系统字库、定制字体（全局字体为 <code>Customize Font Height (Cell)</code>）</li>
+</ul>
+<h3 id="0x42-缺点（不影响使用）"><a href="#0x42-缺点（不影响使用）" class="headerlink" title="0x42 缺点（不影响使用）"></a>0x42 缺点（不影响使用）</h3><p>与 Nemo 共性问题：</p>
+<ul>
+<li>不支持 data 目录加载，需要打包成 data.grf 然后通过 data.ini 设置优先加载，导致调试相对麻烦一些（赠送了 <code>04-GRF自动打包工具</code> 解决此问题）</li>
+<li>使用 <a href="../ro-bi-ji-grf-encrypt/">GRF-Editor 加密 GRF</a> 时，如果修改了 cps.dll 名称，因偏移位置改变，GRF-Editor 无法自动修改 2023 Ragexe 的 dll 名称，需要使用十六进制编辑器（如 c32asm）打开 Ragexe ，进而查找并修改 cps.dll 的名称</li>
+</ul>
+<p>Patch 问题：</p>
+<ul>
+<li>不支持封包密钥 <code>Customize Packet Key</code> （服务端需要设置的封包密钥为全 0）</li>
+<li>不支持哈希校验 <code>Send MD5 hash packet</code> （服务端需要关闭 Client Hash 校验）</li>
+<li>游戏窗口右上角关闭按钮 <code>X</code> 被强制移除，只能从游戏内点退出按钮、或右键菜单栏图标关闭</li>
+<li>菜单栏的游戏图标无法设置，固定是 齿轮 logo（赠送了 <code>05-exe图标更换工具</code> 解决此问题）</li>
+<li>不支持定制角色字体颜色</li>
+</ul>
+<h2 id="0x40-其他说明"><a href="#0x40-其他说明" class="headerlink" title="0x40 其他说明"></a>0x40 其他说明</h2><p>此资源包 <strong>支持</strong> <a href="../2023-rune-system-ui/">符文石碑系统</a> 和 <a href="../2023-emote-system-ui/">新表情系统</a>。</p>
+<p>但是 <strong>不包含</strong> <a href="../2023-rune-system-ui/">符文石碑系统</a> 和 <a href="../2023-emote-system-ui/">新表情系统</a>。</p>
+<p>这两个系统涉及服务端源码修改，需要额外购买（没有购买也可正常游戏，不影响使用）。</p>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/02.jpg" alt="符文石碑系统 和 新表情系统 效果"></p>
+<h2 id="0x60-资源下载"><a href="#0x60-资源下载" class="headerlink" title="0x60 资源下载"></a>0x60 资源下载</h2><ul>
+<li>腾讯微云： <a target="_blank" rel="noopener" href="https://share.weiyun.com/LQ2lrJfs">https://share.weiyun.com/LQ2lrJfs</a></li>
+<li>扫码下载：</li>
+</ul>
+<p><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/game/ro/feature/2023-client-ragexe/04.png"></p>
+<blockquote>
+<p>解压密码请付款后联系客服获取</p>
+</blockquote>
+<h2 id="0x70-更多内容"><a href="#0x70-更多内容" class="headerlink" title="0x70 更多内容"></a>0x70 更多内容</h2><table>
+<thead>
+<tr>
+<th align="center">线上门店</th>
+<th align="center">传送门</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">仙境商城</td>
+<td align="center">【<a href="https://store.casualro.top/">全球直连</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.gitee.io/ro-store/">国内线路</a>】【<a target="_blank" rel="noopener" href="https://casual-ragnarok.github.io/ro-store/">海外线路</a>】</td>
+</tr>
+<tr>
+<td align="center">淘宝直营</td>
+<td align="center">【<a target="_blank" rel="noopener" href="https://shop198516620.taobao.com/?spm=a1z10.5-c-s.0.0.6ccd5b6aRXeJIo">缘续城</a>】</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><a href="../../../npclist/readme/">在售 NPC 脚本清单</a></p>
+</blockquote>
+<h2 id="0xFF-联系我们"><a href="#0xFF-联系我们" class="headerlink" title="0xFF 联系我们"></a>0xFF 联系我们</h2><table>
+<thead>
+<tr>
+<th align="center">联系方式</th>
+<th align="center">信息</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center">QQ</td>
+<td align="center">123742030</td>
+</tr>
+<tr>
+<td align="center">QQ 群</td>
+<td align="center">198208745</td>
+</tr>
+<tr>
+<td align="center">Email</td>
+<td align="center"><a href="mailto:123742030@qq.com">123742030@qq.com</a></td>
+</tr>
+<tr>
+<td align="center">Telegram</td>
+<td align="center"><a target="_blank" rel="noopener" href="https://t.me/CasualRagnarok">https://t.me/CasualRagnarok</a></td>
+</tr>
+<tr>
+<td align="center">Discord</td>
+<td align="center"><a target="_blank" rel="noopener" href="https://discord.gg/epsZfNng">https://discord.gg/epsZfNng</a></td>
+</tr>
+<tr>
+<td align="center">Wechat</td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/contacts/CRO-CC.jpg" alt="微信客服"></td>
+</tr>
+</tbody></table>
+<script>
+        document.querySelectorAll('.github-emoji')
+          .forEach(el => {
+            if (!el.dataset.src) { return; }
+            const img = document.createElement('img');
+            img.style = 'display:none !important;';
+            img.src = el.dataset.src;
+            img.addEventListener('error', () => {
+              img.remove();
+              el.style.color = 'inherit';
+              el.style.backgroundImage = 'none';
+              el.style.background = 'none';
+            });
+            img.addEventListener('load', () => {
+              img.remove();
+            });
+            document.body.appendChild(img);
+          });
+      </script></div></article><div class="detail-rail"><aside class="detail-sidebar"><h2>快捷入口</h2><a href="/catalog/">▦ 全部商品 →</a><a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ NPC List 省流版 →</a></aside></div></div>
+
+</main>
+  <footer class="store-footer"><strong>随缘仙境 RO 商城</strong><p>为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。</p><a href="/catalog/">全部商品</a> · <a target="_blank" rel="noopener" href="https://npc.casualro.top/">NPC List</a></footer>
+</body>
+</html>

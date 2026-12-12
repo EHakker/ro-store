@@ -1,0 +1,199 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>功能类 · 随缘仙境 RO 商城</title>
+  <meta name="description" content="为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。">
+  <link rel="icon" href="/images/store/favicon.svg">
+  <link rel="stylesheet" href="https://repos.casualro.top/shared/chrome.css">
+  <link rel="stylesheet" href="/store.css?v=ee2a3351d0d2">
+  <script defer src="/store.js?v=d8eb7437e6ab"></script>
+  
+  <meta name="store-image-cdn" content="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master" data-root="/">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <script>
+    document.addEventListener('error', function(event) {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement)) return;
+      const setting = document.querySelector('meta[name="store-image-cdn"]');
+      const prefix = setting.content + '/';
+      const source = image.currentSrc || image.src;
+      if (source.startsWith(prefix)) {
+        image.removeAttribute('srcset');
+        image.src = setting.dataset.root + source.slice(prefix.length);
+      }
+    }, true);
+  </script>
+  
+<meta name="generator" content="Hexo 5.1.1"><link rel="alternate" href="/atom.xml" title="仙境商城" type="application/atom+xml">
+<link rel="stylesheet" href="/css/prism-tomorrow.css" type="text/css">
+<link rel="stylesheet" href="/css/prism-line-numbers.css" type="text/css"></head>
+<body data-products-url="/store-products.json" data-root="/">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header id="header"></header><script defer data-site="store" data-mode="navigation" src="https://repos.casualro.top/shared/site.js"></script>
+  <header class="store-masthead" style="background-image:url('https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png')" data-background-origin="/images/store/hero-sakura.png" data-background-cdn="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/store/hero-sakura.png">
+    <a class="store-brand" href="/"><img src="/images/store/favicon.svg" alt="" width="56" height="56"><span><strong>随缘仙境 RO 商城</strong><small>Ragnarok Online · NPC Script Store</small></span></a>
+    <a class="home-link" target="_blank" rel="noopener" href="https://casualro.top/">返回官网 ↗</a>
+  </header>
+  <nav class="store-navigation" aria-label="商城导航">
+    <a href="/" >⌂ 首页</a>
+    <a href="/catalog/">▦ 全部商品</a>
+    <a href="/catalog/?sort=updated">◷ 最近更新</a>
+    <a target="_blank" rel="noopener" href="https://npc.casualro.top/">☷ 省流版清单（NPC List）↗</a>
+    <form action="/catalog/" role="search"><label class="sr-only" for="store-search">搜索商品编号、名称或功能</label><input id="store-search" type="search" name="q" placeholder="搜索商品编号、名称或功能…"><button aria-label="搜索">⌕</button></form>
+  </nav>
+  <main id="main" class="store-main">
+<p class="breadcrumbs"><a href="/">首页</a> › 商品分类 › 功能类</p>
+<div class="store-workspace catalog-workspace" data-catalog data-category="功能类">
+<aside class="store-sidebar">
+  <h2>✿ 商品分类</h2>
+  <nav aria-label="商品分类"><a href="/catalog/" >全部商品 <span>119</span></a>
+  <a href="/catalog/%E5%95%86%E5%BA%97%E7%B1%BB/" >商店类<span>22</span></a><a href="/catalog/%E5%8A%9F%E8%83%BD%E7%B1%BB/" aria-current="page">功能类<span>33</span></a><a href="/catalog/%E6%89%A9%E5%B1%95%E5%8C%85/" >扩展包<span>7</span></a><a href="/catalog/%E4%BC%A0%E9%80%81%E7%B1%BB/" >传送类<span>11</span></a><a href="/catalog/%E6%B4%BB%E5%8A%A8%E7%B1%BB/" >活动类<span>5</span></a><a href="/catalog/%E5%89%AF%E6%9C%AC%E7%B1%BB/" >副本类<span>21</span></a><a href="/catalog/%E4%BB%BB%E5%8A%A1%E7%B1%BB/" >任务类<span>10</span></a><a href="/catalog/%E5%91%BD%E4%BB%A4%E7%B1%BB/" >命令类<span>2</span></a><a href="/catalog/%E7%AE%A1%E7%90%86%E7%B1%BB/" >管理类<span>3</span></a><a href="/catalog/%E8%A7%A6%E5%8F%91%E5%99%A8/" >触发器<span>5</span></a></nav>
+  <details class="catalog-filter-panel" open><summary>价格与适用系列筛选 <span aria-hidden="true">⌄</span></summary><form id="catalog-filters"><h3>快速筛选</h3><label>适用系列<select name="series"><option value="">全部系列</option><option>rAthena 系列</option></select></label><fieldset><legend>价格区间（元）</legend><div class="price-range"><label><span class="sr-only">最低价格</span><input name="min" type="number" min="0" step="0.01" placeholder="最低"></label><span>—</span><label><span class="sr-only">最高价格</span><input name="max" type="number" min="0" step="0.01" placeholder="最高"></label></div></fieldset><button class="button" type="submit">筛选商品</button><button class="reset-button" type="reset">清除筛选</button></form></details>
+</aside>
+
+<section class="store-content"><header class="catalog-heading"><div><span class="eyebrow">SCRIPT COLLECTION</span><h1>功能类</h1><p>按编号、功能与适用系列，找到需要的脚本。</p></div><a class="button" target="_blank" rel="noopener" href="https://npc.casualro.top/">省流版清单 ↗</a></header>
+<form class="catalog-toolbar" id="catalog-toolbar"><label><span class="sr-only">搜索商品</span><input type="search" name="q" placeholder="搜索编号、名称或功能"></label><label>排序 <select name="sort"><option value="created">最新上架</option><option value="updated">最近更新</option><option value="price-asc">价格从低到高</option><option value="price-desc">价格从高到低</option><option value="id">商品编号</option></select></label><button class="small-button" type="submit">搜索</button></form>
+<p class="result-count" aria-live="polite">共 33 款商品</p>
+<noscript><p>以下展示本分类全部商品；启用 JavaScript 可搜索、筛选及分页。</p></noscript>
+<div class="product-grid catalog-products"><article class="product-card" data-product-id="1004">
+  <a class="product-cover" href="/game/ro/npc/1004-prison/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1004.jpg" alt="监狱系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1004-prison/readme/">监狱系统</a></h3><p class="product-meta">#1004 <span>v1.3</span></p><p class="product-summary">一个简单的监狱惩罚脚本，它可以让囚犯振作起来。但随着监禁次数越多、惩罚会越来越重，犯人们能想出办法逃出生天吗？</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥50</strong><a class="small-button" href="/game/ro/npc/1004-prison/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1005">
+  <a class="product-cover" href="/game/ro/npc/1005-queyjob/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1005.webp" alt="查询职业代码"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1005-queyjob/readme/">查询职业代码</a></h3><p class="product-meta">#1005 <span>v1.0</span></p><p class="product-summary">查询职业树的各个职业代码（支持四转）、扩展职业、杜兰族</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥100</strong><a class="small-button" href="/game/ro/npc/1005-queyjob/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1011">
+  <a class="product-cover" href="/game/ro/npc/1011-bossbroadcast/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1011.jpg" alt="BOSS 击杀广播"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1011-bossbroadcast/readme/">BOSS 击杀广播</a></h3><p class="product-meta">#1011 <span>v1.1</span></p><p class="product-summary">BOSS 原本所在地图的 BOSS 死亡后自动发送世界广播公告死亡时间。目前支持 46 只 MVP/BOSS 。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥18</strong><a class="small-button" href="/game/ro/npc/1011-bossbroadcast/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1012">
+  <a class="product-cover" href="/game/ro/npc/1012-broadcastclub/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1012.webp" alt="广播电台"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1012-broadcastclub/readme/">广播电台</a></h3><p class="product-meta">#1012 <span>v1.0</span></p><p class="product-summary">全服广播电台，支持组队/公会/征友/自定义广播</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥50</strong><a class="small-button" href="/game/ro/npc/1012-broadcastclub/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1016">
+  <a class="product-cover" href="/game/ro/npc/1016-bankkafra/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1016.webp" alt="卡普拉银行"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1016-bankkafra/readme/">卡普拉银行</a></h3><p class="product-meta">#1016 <span>v1.3</span></p><p class="product-summary">支持玩家存款并按日计息</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥100</strong><a class="small-button" href="/game/ro/npc/1016-bankkafra/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1017">
+  <a class="product-cover" href="/game/ro/npc/1017-bugselfsvc/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1017.webp" alt="卡 BUG 自助服务"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1017-bugselfsvc/readme/">卡 BUG 自助服务</a></h3><p class="product-meta">#1017 <span>v1.0</span></p><p class="product-summary">自杀；删除身上图档丢失的 BUG 物品，主要针对客户端丢失图档的情况；清空身上所有物品；卸下身上所有装备</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥500</strong><a class="small-button" href="/game/ro/npc/1017-bugselfsvc/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1018">
+  <a class="product-cover" href="/game/ro/npc/1018-dismountcard/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1018.webp" alt="安全拆卡老妖婆"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1018-dismountcard/readme/">安全拆卡老妖婆</a></h3><p class="product-meta">#1018 <span>v1.0</span></p><p class="product-summary">安全拆除装备上的卡片</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥10</strong><a class="small-button" href="/game/ro/npc/1018-dismountcard/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1019">
+  <a class="product-cover" href="/game/ro/npc/1019-fountain/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1019.jpg" alt="神奇泉水"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1019-fountain/readme/">神奇泉水</a></h3><p class="product-meta">#1019 <span>v1.0</span></p><p class="product-summary">坐落在普隆德拉首都四个方位的神奇泉水：东门-财富之泉、南门-治愈之泉、西门-经验之泉、北门-许愿之泉</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥48</strong><a class="small-button" href="/game/ro/npc/1019-fountain/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1020">
+  <a class="product-cover" href="/game/ro/npc/1020-healersmm/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1020.jpg" alt="城镇治愈师（音乐精灵）"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1020-healersmm/readme/">城镇治愈师（音乐精灵）</a></h3><p class="product-meta">#1020 <span>v1.1</span></p><p class="product-summary">音乐精灵治愈师，以其经典的 SMM 形象而知名，分布在各大主要城市。玩家只需支付少量代价即可恢复巅峰状态。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥198</strong><a class="small-button" href="/game/ro/npc/1020-healersmm/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1021">
+  <a class="product-cover" href="/game/ro/npc/1021-movepoli/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1021.webp" alt="会走路的波利"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1021-movepoli/readme/">会走路的波利</a></h3><p class="product-meta">#1021 <span>v1.0</span></p><p class="product-summary">移动的波利 NPC，和它对话会随机掉落物品哦 ~ 似乎还是某个大型副本的关键 NPC 哦 ~</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥100</strong><a class="small-button" href="/game/ro/npc/1021-movepoli/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1022">
+  <a class="product-cover" href="/game/ro/npc/1022-onekeymaster/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1022.webp" alt="一键大师"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1022-onekeymaster/readme/">一键大师</a></h3><p class="product-meta">#1022 <span>v1.0</span></p><p class="product-summary">一键满状态、超强状态、全身鉴定、全身修复、精炼+10/+15/+20、破产、暗杀，你能想到不能想到的功能，都一键实现！</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥200</strong><a class="small-button" href="/game/ro/npc/1022-onekeymaster/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1023">
+  <a class="product-cover" href="/game/ro/npc/1023-stylist/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1023.webp" alt="托尼老师"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1023-stylist/readme/">托尼老师</a></h3><p class="product-meta">#1023 <span>v1.0</span></p><p class="product-summary">衣服染色、头发染色、改变发型、变性、职业幻化 等</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1023-stylist/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1024">
+  <a class="product-cover" href="/game/ro/npc/1024-woe/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1024.webp" alt="WOE 控制器"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1024-woe/readme/">WOE 控制器</a></h3><p class="product-meta">#1024 <span>v1.1</span></p><p class="product-summary">专为 War of Emperium （即 GVG）设计的控制器。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1024-woe/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1025">
+  <a class="product-cover" href="/game/ro/npc/1025-equipsigner/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1025.webp" alt="装备签名系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1025-equipsigner/readme/">装备签名系统</a></h3><p class="product-meta">#1025 <span>v1.0</span></p><p class="product-summary">在装备上签上你的名字</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1025-equipsigner/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1026">
+  <a class="product-cover" href="/game/ro/npc/1026-equippurify/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1026.webp" alt="装备洗炼系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1026-equippurify/readme/">装备洗炼系统</a></h3><p class="product-meta">#1026 <span>v1.0</span></p><p class="product-summary">每次洗炼时，随机从 255 条中选择 1 个词条、随机赋予该词条的属性值。每件装备最多洗炼 5 个词条，可以反复洗炼</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1026-equippurify/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1027">
+  <a class="product-cover" href="/game/ro/npc/1027-equipmaster/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1027.webp" alt="八系统装备强化大师"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1027-equipmaster/readme/">八系统装备强化大师</a></h3><p class="product-meta">#1027 <span>v1.0</span></p><p class="product-summary">支持对装备的八个系统进行强化：精炼、洗炼、评价、属性、强悍、签名、附魔、插/拆卡。支持时装强化。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1027-equipmaster/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1028">
+  <a class="product-cover" href="/game/ro/npc/1028-robook/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1028.webp" alt="RO 手册"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1028-robook/readme/">RO 手册</a></h3><p class="product-meta">#1028 <span>v1.0</span></p><p class="product-summary">RO 手册</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1028-robook/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1029">
+  <a class="product-cover" href="/game/ro/npc/1029-blackjack/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1029.webp" alt="二十一点"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1029-blackjack/readme/">二十一点</a></h3><p class="product-meta">#1029 <span>v1.0</span></p><p class="product-summary">二十一点</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1029-blackjack/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1030">
+  <a class="product-cover" href="/game/ro/npc/1030-rpsroulette/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1030.webp" alt="俄罗斯轮盘"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1030-rpsroulette/readme/">俄罗斯轮盘</a></h3><p class="product-meta">#1030 <span>v1.0</span></p><p class="product-summary">俄罗斯轮盘</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1030-rpsroulette/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1031">
+  <a class="product-cover" href="/game/ro/npc/1031-bossinfo/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1031.jpg" alt="BOSS 情报面板"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1031-bossinfo/readme/">BOSS 情报面板</a></h3><p class="product-meta">#1031 <span>v1.0</span></p><p class="product-summary">提供地图上任意一只 MVP/BOSS 的详细情报：名称、等级、所在地图、实时坐标、当前存活状态、最后击杀玩家、复活时间。如果玩家愿意支付 10W ROz，还能实时传送到对应 BOSS 身边。</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥148</strong><a class="small-button" href="/game/ro/npc/1031-bossinfo/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1032">
+  <a class="product-cover" href="/game/ro/npc/1032-iteminfo/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1032.webp" alt="道具情报面板"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1032-iteminfo/readme/">道具情报面板</a></h3><p class="product-meta">#1032 <span>v1.0</span></p><p class="product-summary">道具情报面板</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1032-iteminfo/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1033">
+  <a class="product-cover" href="/game/ro/npc/1033-mobinfo/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1033.webp" alt="魔物情报面板"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1033-mobinfo/readme/">魔物情报面板</a></h3><p class="product-meta">#1033 <span>v1.0</span></p><p class="product-summary">魔物情报面板</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥800</strong><a class="small-button" href="/game/ro/npc/1033-mobinfo/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1034">
+  <a class="product-cover" href="/game/ro/npc/1034-questinfo/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1034.webp" alt="自定义任务面板"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1034-questinfo/readme/">自定义任务面板</a></h3><p class="product-meta">#1034 <span>v1.0</span></p><p class="product-summary">自定义任务面板</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥500</strong><a class="small-button" href="/game/ro/npc/1034-questinfo/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1035">
+  <a class="product-cover" href="/game/ro/npc/1035-novicetips/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1035.webp" alt="服务器公告面板"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1035-novicetips/readme/">服务器公告面板</a></h3><p class="product-meta">#1035 <span>v1.0</span></p><p class="product-summary">新手村服务器公告面板</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥50</strong><a class="small-button" href="/game/ro/npc/1035-novicetips/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1095">
+  <a class="product-cover" href="/game/ro/npc/1095-brushlevel/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1095.webp" alt="刷级地图"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1095-brushlevel/readme/">刷级地图</a></h3><p class="product-meta">#1095 <span>v1.0</span></p><p class="product-summary">刷级地图</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥200</strong><a class="small-button" href="/game/ro/npc/1095-brushlevel/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1097">
+  <a class="product-cover" href="/game/ro/npc/1097-refine/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1097.webp" alt="精炼系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1097-refine/readme/">精炼系统</a></h3><p class="product-meta">#1097 <span>v3.5</span></p><p class="product-summary">精炼系统（+1 ~ +7）</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥5</strong><a class="small-button" href="/game/ro/npc/1097-refine/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1098">
+  <a class="product-cover" href="/game/ro/npc/1098-hdrefine/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1098.webp" alt="HD 精炼系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1098-hdrefine/readme/">HD 精炼系统</a></h3><p class="product-meta">#1098 <span>v1.0</span></p><p class="product-summary">精炼系统（+7 ~ +9）</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥10</strong><a class="small-button" href="/game/ro/npc/1098-hdrefine/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1099">
+  <a class="product-cover" href="/game/ro/npc/1099-refineplus/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1099.webp" alt="精炼系统 Plus"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1099-refineplus/readme/">精炼系统 Plus</a></h3><p class="product-meta">#1099 <span>v1.0</span></p><p class="product-summary">精炼系统（&gt;= +10）</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥10</strong><a class="small-button" href="/game/ro/npc/1099-refineplus/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1100">
+  <a class="product-cover" href="/game/ro/npc/1100-ticketrefine/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1100.webp" alt="安全精炼系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1100-ticketrefine/readme/">安全精炼系统</a></h3><p class="product-meta">#1100 <span>v1.0</span></p><p class="product-summary">消耗 安全精炼券 对装备进行高阶精炼</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥20</strong><a class="small-button" href="/game/ro/npc/1100-ticketrefine/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1101">
+  <a class="product-cover" href="/game/ro/npc/1101-shadowrefine/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1101.webp" alt="影子精炼系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1101-shadowrefine/readme/">影子精炼系统</a></h3><p class="product-meta">#1101 <span>v1.0</span></p><p class="product-summary">影子精炼系统</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥30</strong><a class="small-button" href="/game/ro/npc/1101-shadowrefine/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1102">
+  <a class="product-cover" href="/game/ro/npc/1102-enchanupg/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1102.webp" alt="装备附魔系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1102-enchanupg/readme/">装备附魔系统</a></h3><p class="product-meta">#1102 <span>v1.0</span></p><p class="product-summary">恶魔附魔大师</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥50</strong><a class="small-button" href="/game/ro/npc/1102-enchanupg/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1103">
+  <a class="product-cover" href="/game/ro/npc/1103-grade/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1103.webp" alt="装备评级系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1103-grade/readme/">装备评级系统</a></h3><p class="product-meta">#1103 <span>v1.0</span></p><p class="product-summary">装备评级系统</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥50</strong><a class="small-button" href="/game/ro/npc/1103-grade/readme/">详情 →</a></div></div>
+</article>
+<article class="product-card" data-product-id="1104">
+  <a class="product-cover" href="/game/ro/npc/1104-malangdocostume/readme/"><img loading="lazy" src="https://cdn.jsdelivr.net/gh/EHakker/ro-store@master/images/article/game/ro/npc/1104.webp" alt="时装附魔系统"><span class="cover-category">功能类</span></a>
+  <div class="product-copy"><h3><a href="/game/ro/npc/1104-malangdocostume/readme/">时装附魔系统</a></h3><p class="product-meta">#1104 <span>v1.0</span></p><p class="product-summary">时装附魔</p><p class="product-series">rAthena 系列</p><div class="product-bottom"><strong class="price">￥50</strong><a class="small-button" href="/game/ro/npc/1104-malangdocostume/readme/">详情 →</a></div></div>
+</article>
+</div>
+<nav class="catalog-pagination" aria-label="商品分页"></nav>
+</section></div>
+</main>
+  <footer class="store-footer"><strong>随缘仙境 RO 商城</strong><p>为你的 RO 世界增添更多玩法。价格、版本和适用系列以各商品说明为准。</p><a href="/catalog/">全部商品</a> · <a target="_blank" rel="noopener" href="https://npc.casualro.top/">NPC List</a></footer>
+</body>
+</html>
